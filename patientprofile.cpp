@@ -28,15 +28,15 @@ void patientprofile(PatientData &patient, SymptomData &symptomData)
 {
     int choice;
     
-    cout << "                                                                               +============================================================+" << endl;
-    cout << "                                                                               ||                  PATIENT PROFILE MENU                    ||" << endl;
-    cout << "                                                                               +============================================================+" << endl;
-    cout << "                                                                               ||            [ 1 ] Update Personal Information             ||" << endl;
-    cout << "                                                                               ||            [ 2 ] View Symptom Summary                    ||" << endl;
-    cout << "                                                                               ||            [ 3 ] Print User Profile                      ||" << endl;
-    cout << "                                                                               ||            [ 4 ] Back to Main Menu                       ||" << endl;
-    cout << "                                                                               +============================================================+" << endl;
-    cout << "                                                                                                   Enter your choice: ";
+    cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m                  PATIENT PROFILE MENU                      \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m            [ 1 ] Update Personal Information               \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m            [ 2 ] View Symptom Summary                      \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m            [ 3 ] Print User Profile                        \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m            [ 4 ] Back to Main Menu                         \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
+    cout << "                                                                                               Enter your choice: ";
     cin >> choice;
 
     switch (choice)

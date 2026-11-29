@@ -17,10 +17,10 @@ bool medicodebanner(PatientData& patient, SymptomData &symptomData)
     string code;
     int choice;
     
-    cout << "                                                                                            +================================+" << endl;
-    cout << "                                                                                                      Input USSD: ";
+    cout << "                                                                                            \033[31m+================================+\033[0m" << endl;
+    cout << "                                                                                                     Input USSD: ";
     cin >> code;
-    cout << "                                                                                            +================================+" << endl;
+    cout << "                                                                                            \033[31m+================================+\033[0m" << endl;
     cout << endl;
     cout << endl;
 

@@ -21,15 +21,14 @@ void mainmenu(PatientData &patient, SymptomData &symptoms)
     while (true)
     {
         cout << endl;
-
-        displayQuestionBox("MAIN MENU", {
-            "[ 1 ] REQUEST A DOCTOR",
-            "[ 2 ] PATIENT PROFILE",
-            "[ 3 ] EXIT"
-        });
-
-        cout << endl;
-        cout << "Enter your choice: ";
+        cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
+        cout << "                                                                           \033[31m||\033[0m                       MAIN MENU                            \033[31m||\033[0m" << endl;
+        cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
+        cout << "                                                                           \033[31m||\033[0m                   [ 1 ] REQUEST A DOCTOR                   \033[31m||\033[0m" << endl;
+        cout << "                                                                           \033[31m||\033[0m                   [ 2 ] PATIENT PROFILE                    \033[31m||\033[0m" << endl;
+        cout << "                                                                           \033[31m||\033[0m                   [ 3 ] EXIT                               \033[31m||\033[0m" << endl;
+        cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
+        cout << "                                                                                               Enter your choice: ";
 
         // Check if the input is a valid integer
         if (!(cin >> choice))
@@ -54,7 +53,7 @@ void mainmenu(PatientData &patient, SymptomData &symptoms)
             case 2:
             {
                 cout << endl;
-                cout << "Accessing Patient Profile..." << endl;
+                cout << "                                                                                   Accessing Patient Profile..." << endl;
 
                 patientprofile(patient, symptoms);
 

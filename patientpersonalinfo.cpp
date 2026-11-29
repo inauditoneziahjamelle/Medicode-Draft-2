@@ -2,6 +2,7 @@
 #include <limits>
 #include <random>
 #include <string>
+#include <sstream>
 #include <set>
 #include <stdexcept>
 #include <windows.h>
@@ -65,8 +66,8 @@ int readChoice(int minimum, int maximum)
         }
         catch (const invalid_argument&)
         {
-                                cout << indent << "\033[3;31mPlease enter a number only.\033[0m" << endl;
-                                cout << indent << "Please enter your choice: ";
+            cout << indent << "\033[3;31mPlease enter a number only.\033[0m" << endl;
+            cout << indent << "Please enter your choice: ";
             continue;
         }
         catch (const out_of_range&)
@@ -146,9 +147,9 @@ void patientpersonalinfo(PatientData &patient)
     // I. GENERAL DATA
 
     cout << endl;
-    cout << "                                                                           +=============================================================+" << endl;
-    cout << "                                                                           ||                  \033[1mPATIENT'S INFORMATION\033[0m                    ||" << endl; 
-    cout << "                                                                           +=============================================================+" << endl;
+    cout << "                                                                           \033[31m+=============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m                  \033[1mPATIENT'S INFORMATION\033[0m                    \033[31m||\033[0m" << endl; 
+    cout << "                                                                           \033[31m+=============================================================+\033[0m" << endl;
 
     cout << endl;
     cout << "                                                                                               USER ID AND INFORMATION" << endl;
@@ -793,7 +794,26 @@ void patientpersonalinfo(PatientData &patient)
     
     cout << endl;
     cout << "                                                                               II. HISTORY OF PRESENT ILLNESS" << endl;
-    cout << "                                                                               Illnesses: " <<  patient.historyPresentIllness << endl;
+    string illnessPrefix = "                                                                               Illnesses: ";
+
+    istringstream illnessStream(patient.historyPresentIllness);
+    string illness;
+    bool firstIllness = true;
+
+    while (getline(illnessStream, illness))
+    {
+        if (!firstIllness)
+        {
+            cout << string(illnessPrefix.length(), ' ');
+        }
+        else
+        {
+            cout << illnessPrefix;
+            firstIllness = false;
+        }
+
+        cout << illness << endl;
+    }
 
 
     cout << endl;
@@ -841,9 +861,9 @@ void patientpersonalinfo(PatientData &patient)
 
     // FINAL OPTIONS
     cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
-    cout << "                                                                                                   1. Proceed" << endl;
-    cout << "                                                                                                   2. Exit" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   [ 1 ] Proceed" << endl;
+    cout << "                                                                                                   [ 2 ] Exit" << endl;
+    cout << "                                                                                               Enter your choice: ";
     choice = readChoice(1, 2);
 
     if (choice == 1)
@@ -860,9 +880,12 @@ void patientpersonalinfo(PatientData &patient)
     else if (choice == 2)
     {
         cout << endl;
-        cout << "MEDICODE - Quick Care, For A More Convenient Healthcare!"
-             << endl;
-        cout << "Thank you for using MEDICODE." << endl;
+        cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m                                                            \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m  MEDICODE - Quick Care, For A More Convenient Healthcare!  \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m                Thank you for using MEDICODE.               \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m                                                            \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
     }
     else
     {

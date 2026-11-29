@@ -16,20 +16,22 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
 // Display Personal Information Update Menu
     do
     {
-        cout << "\n====================================\n";
-        cout << "     UPDATE PERSONAL INFORMATION\n";
-        cout << "====================================\n";
+        cout << endl;
+        cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m                UPDATE PERSONAL INFORMATION                \033[31m||\033[0m" << endl; 
+        cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m               [ 1 ] Update Name\n";
+        cout << "\033[31m                                                                           ||\033[0m               [ 2 ] Update Age\n";
+        cout << "\033[31m                                                                           ||\033[0m               [ 3 ] Update Sex\n";
+        cout << "\033[31m                                                                           ||\033[0m               [ 4 ] Update Address\n";
+        cout << "\033[31m                                                                           ||\033[0m               [ 5 ] Update Civil Status\n";
+        cout << "\033[31m                                                                           ||\033[0m               [ 6 ] Update All Information\n";
+        cout << "\033[31m                                                                           ||\033[0m               [ 7 ] Back\n";
+        cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
 
-        cout << "1. Update Name\n";
-        cout << "2. Update Age\n";
-        cout << "3. Update Sex\n";
-        cout << "4. Update Address\n";
-        cout << "5. Update Civil Status\n";
-        cout << "6. Update All Information\n";
-        cout << "7. Back\n";
-
-        cout << "\nEnter choice: ";
+        cout << "                                                                                               Enter your choice: ";
         cin >> choice;
+        cout << endl;
 
         cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
@@ -37,32 +39,32 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
         switch (choice)
         {
             case 1:
-                cout << "Current Name: " << patient.name << endl;
-                cout << "Enter New Name: ";
+                cout << "                                                                                               Current Name: " << patient.name << endl;
+                cout << "                                                                                               Enter New Name: ";
                 getline(cin, patient.name);
                 break;
 
             case 2:
-                cout << "Current Age: " << patient.age << endl;
-                cout << "Enter New Age: ";
+                cout << "                                                                                               Current Age: " << patient.age << endl;
+                cout << "                                                                                               Enter New Age: ";
                 getline(cin, patient.age);
                 break;
 
             case 3:
-                cout << "Current Sex: " << patient.sexChoice << endl;
-                cout << "Enter New Sex: ";
+                cout << "                                                                                               Current Sex: " << patient.sexChoice << endl;
+                cout << "                                                                                               Enter New Sex: ";
                 getline(cin, patient.sexChoice);
                 break;
 
             case 4:
-                cout << "Current Address: " << patient.address << endl;
-                cout << "Enter New Address: ";
+                cout << "                                                                                               Current Address: " << patient.address << endl;
+                cout << "                                                                                               Enter New Address: ";
                 getline(cin, patient.address);
                 break;
 
             case 5:
-                cout << "Current Civil Status: " << patient.civilStatus << endl;
-                cout << "Enter New Civil Status: ";
+                cout << "                                                                                               Current Civil Status: " << patient.civilStatus << endl;
+                cout << "                                                                                               Enter New Civil Status: ";
                 getline(cin, patient.civilStatus);
                 break;
 
@@ -96,7 +98,7 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
 
         if (choice >= 1 && choice <= 6)
         {
-            cout << "\nPersonal information updated successfully!\n";
+            cout << "                                                                                               Personal information updated successfully!";
         }
 
     } while (choice != 7); // Continue until user chooses to go back

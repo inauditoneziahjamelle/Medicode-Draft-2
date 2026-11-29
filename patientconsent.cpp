@@ -14,18 +14,18 @@ void patientconsent(PatientData &patient)
     int choice;
 
     cout << endl;
-    cout << "                                                                           +=============================================================+" << endl;
-    cout << "                                                                           ||  \033[0m                    \033[1mPATIENT CONSENT\033[0m                      ||" << endl;
-    cout << "                                                                           +=============================================================+" << endl;
-    cout << "                                                                           ||                                                           ||" << endl;
-    cout << "                                                                           ||     \033[3mBy using MEDICODE, your personal and medical\033[0m          ||" << endl;
-    cout << "                                                                           ||     \033[3minformation will be collected to help provide\033[0m         ||" << endl;
-    cout << "                                                                           ||     \033[3mhealthcare navigation and connect you with a GP.\033[0m      ||" << endl;
-    cout << "                                                                           ||                                                           ||" << endl;
-    cout << "                                                                           +=============================================================+" << endl;
-    cout << "                                                                           ||                        [ 1 ] Agree                        ||" << endl;
-    cout << "                                                                           ||                        [ 2 ] Disagree                     ||" << endl;
-    cout << "                                                                           +=============================================================+" << endl;
+    cout << "                                                                           \033[31m+=============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[31m||  \033[0m                    \033[1mPATIENT CONSENT\033[0m                      \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m+=============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m                                                           \033[31m||" << endl;
+    cout << "                                                                           \033[31m||\033[0m     \033[3mBy using MEDICODE, your personal and medical\033[0m          \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m     \033[3minformation will be collected to help provide\033[0m         \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m     \033[3mhealthcare navigation and connect you with a GP.\033[0m      \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m                                                           \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m+=============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m                        [ 1 ] Agree                        \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m                        [ 2 ] Disagree                     \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m+=============================================================+\033[0m" << endl;
     cout << "                                                                                                   Enter your choice: ";
 
     cin >> choice;
@@ -42,11 +42,11 @@ void patientconsent(PatientData &patient)
     cin.ignore(numeric_limits<streamsize>::max(), '\n');
     cout << endl;
 
-    cout << "                                                                           +=============================================================+" << endl;
+    cout << "                                                                           \033[31m+=============================================================+\033[0m" << endl;
 
     if (choice == 1)
     {
-        cout << "                                                                                   Please input here your personal information." << endl;
+        cout << "                                                                                    Please input here your personal information." << endl;
         patientpersonalinfo(patient);
         return;
     }

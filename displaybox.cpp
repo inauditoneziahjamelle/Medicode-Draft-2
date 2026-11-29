@@ -9,10 +9,10 @@ using namespace std;
 
 void displayQuestionBox(const string& title, const vector<string>& options)
 {
-    const int width = 59;
+    const int width = 71;
     const int consoleWidth = 70;
 
-    int leftPadding = (consoleWidth - width - 2) / 2 + 71;
+    int leftPadding = (consoleWidth - width - 2) / 2 + 70;
 
     if (leftPadding < 0)
     {

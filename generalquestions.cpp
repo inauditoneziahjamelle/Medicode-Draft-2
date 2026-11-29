@@ -271,7 +271,7 @@ bool genquesnum5(PatientData &patient, SymptomData &symptomData)
 
     if (choice == 1)
     {
-        cout << "Please describe your other symptoms in a sentence: ";
+        cout << "                                                                               Please describe your other symptoms: ";
 
         getline(cin >> ws, symptomData.symptoms);
 
@@ -366,11 +366,11 @@ bool genquesnum6(PatientData &patient, SymptomData &symptomData)
             }
             else
             {
-                cout << "You already added \"" << sign << "\".\n";
+                cout << "                                                                                           You already added \"" << sign << "\".\n";
             }
 
-            cout << "Selected so far: " << selectedSigns << "\n";
-            cout << "Add another? (1. Yes, 2. No): ";
+            cout << "                                                                           Selected so far: " << selectedSigns << "\n";
+            cout << "                                                                           Add another? (1. Yes, 2. No): ";
 
             int addMore = readChoice(1, 2);
 
@@ -486,7 +486,7 @@ bool genquesnum8(PatientData &patient, SymptomData &symptomData)
 
     if (choice == 1)
     {
-        cout << "Please enter anything else you'd like to add: ";
+        cout << "                                                                               Please enter anything else you'd like to add: " << endl;
 
         getline(cin >> ws, symptomData.additionalNotes);
 
@@ -528,7 +528,6 @@ bool genquesnum8(PatientData &patient, SymptomData &symptomData)
 
 void displaySymptomSummary(const SymptomData &symptomData)
 {
-    cout << "\n";
 
     displayQuestionBox("SYMPTOM SUMMARY", {
         "Duration: " + symptomData.duration,
@@ -541,12 +540,19 @@ void displaySymptomSummary(const SymptomData &symptomData)
         "Additional Notes: " + symptomData.additionalNotes
     });
 
+    cout << "\n";
+
     if (symptomData.warningSigns != "None of These"
         && !symptomData.warningSigns.empty())
     {
-        cout << "\nIMPORTANT: You selected an urgent warning sign.\n";
-        cout << "Seek immediate professional medical assistance.\n";
-        cout << "Do not wait for an automated consultation.\n";
+        cout << endl;
+        cout << "                                                                           +=============================================================+" << endl;
+        cout << "                                                                           ||  \033[0m                     \033[1mIMPORTANT!:\033[0m                         ||" << endl;
+        cout << "                                                                           +=============================================================+" << endl;
+        cout << "                                                                           ||          \033[3mYou selected an urgent warning sign.\033[0m             ||" << endl;
+        cout << "                                                                           ||      \033[3mDo not wait for an automated consultation.\033[0m          ||" << endl;
+        cout << "                                                                           +=============================================================+" << endl;
+        cout << endl;
     }
 }
 

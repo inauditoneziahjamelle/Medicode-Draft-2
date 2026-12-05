@@ -53,7 +53,7 @@ void mainmenu(PatientData &patient, SymptomData &symptoms)
             case 2:
             {
                 cout << endl;
-                cout << "                                                                                   Accessing Patient Profile..." << endl;
+                cout << "                                                                                           Accessing Patient Profile..." << endl;
 
                 patientprofile(patient, symptoms);
 

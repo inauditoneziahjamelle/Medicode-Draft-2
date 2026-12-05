@@ -28,7 +28,8 @@ int main()
     // VALIDATE USSD FIRST
     if (!medicodebanner(patient, symptomData))
     {
-        cout << "Invalid USSD code. MEDICODE will now close." << endl;
+        cout << endl;
+        cout << "                                                                                       Invalid USSD code. MEDICODE will now close." << endl;
         return false;
     }
 

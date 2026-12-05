@@ -168,7 +168,8 @@ void healthcarefacility()
     // INVALID FACILITY
 
     else
-    {
+    { 
+        cout << endl;
         cout << "                                                                                               Invalid selection!" << endl;
 
         return;

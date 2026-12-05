@@ -147,9 +147,9 @@ void patientpersonalinfo(PatientData &patient)
     // I. GENERAL DATA
 
     cout << endl;
-    cout << "                                                                           \033[31m+=============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[31m||\033[0m                  \033[1mPATIENT'S INFORMATION\033[0m                    \033[31m||\033[0m" << endl; 
-    cout << "                                                                           \033[31m+=============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m                  \033[1mPATIENT'S INFORMATION\033[0m                     \033[31m||\033[0m" << endl; 
+    cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
 
     cout << endl;
     cout << "                                                                                               USER ID AND INFORMATION" << endl;
@@ -774,11 +774,9 @@ void patientpersonalinfo(PatientData &patient)
     // PATIENT SUMMARY
     cout << endl;
     cout << endl;
-    cout << endl;
-    cout << endl;
-    cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
-    cout << "\033[31m                                                                           ||\033[0m                PATIENT INFORMATION SUMMARY                \033[31m||\033[0m" << endl;
-    cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
+    cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
+    cout << "\033[31m                                                                           ||\033[0m                PATIENT INFORMATION SUMMARY                 \033[31m||\033[0m" << endl;
+    cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
 
     cout << "                                                                                               Patient ID: " << patient.patientID << "             " << endl;
 
@@ -860,7 +858,7 @@ void patientpersonalinfo(PatientData &patient)
 
 
     // FINAL OPTIONS
-    cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
+    cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Proceed" << endl;
     cout << "                                                                                                   [ 2 ] Exit" << endl;
     cout << "                                                                                               Enter your choice: ";
@@ -869,9 +867,9 @@ void patientpersonalinfo(PatientData &patient)
     if (choice == 1)
     {
         cout << endl;
-    cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
-    cout << "\033[31m                                                                           ||               \033[1mGENERAL PATIENT QUESTIONS\033[0m                  \033[31m ||\033[0m" << endl; 
-    cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
+    cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
+    cout << "\033[31m                                                                           ||\033[0m                \033[1mGENERAL PATIENT QUESTIONS\033[0m                  \033[31m ||\033[0m" << endl; 
+    cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
 
         SymptomData symptoms{};
         generalquestions(patient, symptoms);

@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <string>
 #include <limits>
@@ -368,9 +367,9 @@ bool genquesnum6(PatientData &patient, SymptomData &symptomData)
             {
                 cout << "                                                                                           You already added \"" << sign << "\".\n";
             }
-
-            cout << "                                                                           Selected so far: " << selectedSigns << "\n";
-            cout << "                                                                           Add another? (1. Yes, 2. No): ";
+            cout << endl;
+            cout << "                                                                                       Selected so far: " << selectedSigns << "\n";
+            cout << "                                                                                       Add another? (1. Yes, 2. No): ";
 
             int addMore = readChoice(1, 2);
 
@@ -486,7 +485,7 @@ bool genquesnum8(PatientData &patient, SymptomData &symptomData)
 
     if (choice == 1)
     {
-        cout << "                                                                               Please enter anything else you'd like to add: " << endl;
+        cout << "                                                                               Please enter anything else you'd like to add: ";
 
         getline(cin >> ws, symptomData.additionalNotes);
 
@@ -530,14 +529,14 @@ void displaySymptomSummary(const SymptomData &symptomData)
 {
 
     displayQuestionBox("SYMPTOM SUMMARY", {
-        "Duration: " + symptomData.duration,
-        "Severity: " + symptomData.severity,
-        "Impact on Activities: " + symptomData.impact,
-        "Progression: " + symptomData.progression,
-        "Other Symptoms: " + symptomData.symptoms,
-        "Urgent Signs: " + symptomData.warningSigns,
-        "Medication/Treatment: " + symptomData.medications,
-        "Additional Notes: " + symptomData.additionalNotes
+        "\033[33mDuration:\033[0m " + symptomData.duration,
+        "\033[33mSeverity:\033[0m " + symptomData.severity,
+        "\033[33mImpact on Activities:\033[0m " + symptomData.impact,
+        "\033[33mProgression:\033[0m " + symptomData.progression,
+        "\033[33mOther Symptoms:\033[0m " + symptomData.symptoms,
+        "\033[33mUrgent Signs:\033[0m " + symptomData.warningSigns,
+        "\033[33mMedication/Treatment:\033[0m " + symptomData.medications,
+        "\033[33mAdditional Notes:\033[0m " + symptomData.additionalNotes
     });
 
     cout << "\n";
@@ -546,13 +545,12 @@ void displaySymptomSummary(const SymptomData &symptomData)
         && !symptomData.warningSigns.empty())
     {
         cout << endl;
-        cout << "                                                                           +=============================================================+" << endl;
-        cout << "                                                                           ||  \033[0m                     \033[1mIMPORTANT!:\033[0m                         ||" << endl;
-        cout << "                                                                           +=============================================================+" << endl;
-        cout << "                                                                           ||          \033[3mYou selected an urgent warning sign.\033[0m             ||" << endl;
-        cout << "                                                                           ||      \033[3mDo not wait for an automated consultation.\033[0m          ||" << endl;
-        cout << "                                                                           +=============================================================+" << endl;
-        cout << endl;
+        cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
+        cout << "\033[31m                                                                           ||  \033[0m                      \033[1mIMPORTANT!:\033[0m                         \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
+        cout << "\033[31m                                                                           ||         \033[0m     \033[3mYou selected an urgent warning sign.\033[0m          \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||      \033[0m    \033[3mDo not wait for an automated consultation.\033[0m        \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
     }
 }
 

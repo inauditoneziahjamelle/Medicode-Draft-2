@@ -17,17 +17,17 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
     do
     {
         cout << endl;
-        cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
-        cout << "\033[31m                                                                           ||\033[0m                UPDATE PERSONAL INFORMATION                \033[31m||\033[0m" << endl; 
-        cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
-        cout << "\033[31m                                                                           ||\033[0m               [ 1 ] Update Name\n";
-        cout << "\033[31m                                                                           ||\033[0m               [ 2 ] Update Age\n";
-        cout << "\033[31m                                                                           ||\033[0m               [ 3 ] Update Sex\n";
-        cout << "\033[31m                                                                           ||\033[0m               [ 4 ] Update Address\n";
-        cout << "\033[31m                                                                           ||\033[0m               [ 5 ] Update Civil Status\n";
-        cout << "\033[31m                                                                           ||\033[0m               [ 6 ] Update All Information\n";
-        cout << "\033[31m                                                                           ||\033[0m               [ 7 ] Back\n";
-        cout << "\033[31m                                                                           +=============================================================+\033[0m" << endl;
+        cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m               UPDATE PERSONAL INFORMATION                  \033[31m||\033[0m" << endl; 
+        cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m              [ 1 ] Update Name                             \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m              [ 2 ] Update Age                              \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m              [ 3 ] Update Sex                              \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m              [ 4 ] Update Address                          \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m              [ 5 ] Update Civil Status                     \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m              [ 6 ] Update All Information                  \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||\033[0m              [ 7 ] Back                                    \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
 
         cout << "                                                                                               Enter your choice: ";
         cin >> choice;
@@ -69,36 +69,39 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
                 break;
 
             case 6:
-                cout << "\nEnter Updated Information\n";
+                cout << "                                                                                             Enter Updated Information\n";
 
-                cout << "Name: ";
+                cout << "                                                                                               Name: ";
                 getline(cin, patient.name);
 
-                cout << "Age: ";
+                cout << "                                                                                               Age: ";
                 getline(cin, patient.age);
 
-                cout << "Sex: ";
+                cout << "                                                                                               Sex: ";
                 getline(cin, patient.sexChoice);
 
-                cout << "Address: ";
+                cout << "                                                                                               Address: ";
                 getline(cin, patient.address);
 
-                cout << "Civil Status: ";
+                cout << "                                                                                               Civil Status: ";
                 getline(cin, patient.civilStatus);
                 break;
 
             case 7:
-                cout << "\nReturning...\n";
+                cout << "\n                                                                                                  Returning...\n";
+                cout << "\n";
                 patientprofile(patient, symptomData);
                 return;
 
             default:
-                cout << "\nInvalid choice.\n";
+                cout << "\n                                                                                                 Invalid choice.\n";
         }
 
         if (choice >= 1 && choice <= 6)
         {
-            cout << "                                                                                               Personal information updated successfully!";
+            cout << endl;
+            cout << "                                                                                       Personal information updated successfully!" << endl;
+            cout << endl;
         }
 
     } while (choice != 7); // Continue until user chooses to go back

@@ -2,17 +2,92 @@
 #include <iomanip>
 #include <string>
 #include <vector>
+#include <sstream>
 
 #include "displaybox.h"
 
 using namespace std;
 
+// AUTOMATIC TEXT WRAPPING
+vector<string> wrapText(const string& text, int maxWidth)
+{
+    vector<string> lines;
+    stringstream ss(text);
+    string word;
+    string currentLine;
+
+    while (ss >> word)
+    {
+        if (currentLine.empty())
+        {
+            currentLine = word;
+        }
+        else if (currentLine.length() + word.length() + 1 <= maxWidth)
+        {
+            currentLine += " " + word;
+        }
+        else
+        {
+            lines.push_back(currentLine);
+            currentLine = word;
+        }
+    }
+
+    if (!currentLine.empty())
+    {
+        lines.push_back(currentLine);
+    }
+
+    return lines;
+}
+
+// CALCULATE VISIBLE TEXT LENGTH (IGNORES ANSI COLOR CODES)
+int visibleLength(const string& text)
+{
+    int length = 0;
+
+    for (size_t i = 0; i < text.length(); i++)
+    {
+        if (text[i] == '\033' && i + 1 < text.length() && text[i + 1] == '[')
+        {
+            i += 2;
+
+            while (i < text.length() && !(text[i] >= '@' && text[i] <= '~'))
+            {
+                i++;
+            }
+        }
+        else
+        {
+            length++;
+        }
+    }
+
+    return length;
+}
+
+// DISPLAY BOX CONTENT WITH FIXED BORDER ALIGNMENT
+void printBoxLine(const string& content, int width)
+{
+    int textLength = visibleLength(content);
+
+    cout << "\033[31m||\033[0m"
+         << content;
+
+    if (textLength < width)
+    {
+        cout << string(width - textLength, ' ');
+    }
+
+    cout << "\033[31m||\033[0m" << endl;
+}
+
 void displayQuestionBox(const string& title, const vector<string>& options)
 {
-    const int width = 71;
-    const int consoleWidth = 70;
+    const int width = 86;
+    const int consoleWidth = 120;
 
-    int leftPadding = (consoleWidth - width - 2) / 2 + 70;
+    int leftPadding = (consoleWidth - width - 4) / 2 + 47;
 
     if (leftPadding < 0)
     {
@@ -25,32 +100,55 @@ void displayQuestionBox(const string& title, const vector<string>& options)
     cout << endl;
 
     // TOP BORDER
-    cout << padding << "+" << string(width + 2, '=') << "+" << endl;
+    cout << padding
+         << "\033[31m+" << string(width + 2, '=') << "+\033[0m"
+         << endl;
 
     // CENTERED TITLE
-    int titlePadding = (width - title.length()) / 2;
+    int titlePadding = (width - visibleLength(title)) / 2;
 
-    cout << padding << "||"
-         << string(titlePadding, ' ')
-         << title
-         << string(width - titlePadding - title.length(), ' ')
-         << "||" << endl;
+    string centeredTitle =
+        string(titlePadding, ' ') +
+        title +
+        string(width - titlePadding - visibleLength(title), ' ');
+
+    cout << padding;
+    printBoxLine(centeredTitle, width);
 
     // TITLE BOTTOM BORDER
-    cout << padding << "+" << string(width + 2, '=') << "+" << endl;
+    cout << padding
+         << "\033[31m+" << string(width + 2, '=') << "+\033[0m"
+         << endl;
 
-    // OPTIONS
+    // OPTIONS WITH AUTOMATIC TEXT WRAPPING
     for (const string& option : options)
     {
-        cout << padding << "||"
-             << setw(width) << left << ("  " + option)
-             << "||" << endl;
+        vector<string> wrappedLines = wrapText(option, width - 4);
+
+        for (size_t i = 0; i < wrappedLines.size(); i++)
+        {
+            string line;
+
+            if (i == 0)
+            {
+                line = "  " + wrappedLines[i];
+            }
+            else
+            {
+                line = "    " + wrappedLines[i];
+            }
+
+            cout << padding;
+            printBoxLine(line, width);
+        }
     }
 
     // BOTTOM BORDER
-    cout << padding << "+" << string(width + 2, '=') << "+" << endl;
+    cout << padding
+         << "\033[31m+" << string(width + 2, '=') << "+\033[0m"
+         << endl;
 
-    // INPUT PROMPT
+    // CENTERED INPUT PROMPT
     string prompt = "Enter your choice: ";
 
     int promptPadding = (width + 4 - prompt.length()) / 2;

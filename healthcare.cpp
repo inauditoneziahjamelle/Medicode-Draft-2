@@ -19,7 +19,7 @@ void healthcare(PatientData &patient,SymptomData &symptomData)
  
     cout << endl;
     cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[31m||\033[0m                   HEALTHCARE ASSISTANCE                    \033[31m||\033[0m" << endl;
+    cout << "                                                                           \033[31m||\033[0m                  HEALTHCARE ASSISTANCE                     \033[31m||\033[0m" << endl;
     cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
     cout << "                                                                           \033[31m||\033[0m     [ 1 ] View Symptom Summary                             \033[31m||\033[0m" << endl;
     cout << "                                                                           \033[31m||\033[0m     [ 2 ] Connect to an Available General Practitioner     \033[31m||\033[0m" << endl;

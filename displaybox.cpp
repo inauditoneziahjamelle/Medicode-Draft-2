@@ -1,3 +1,4 @@
+
 #include <iostream>
 #include <iomanip>
 #include <string>
@@ -7,6 +8,10 @@
 #include "displaybox.h"
 
 using namespace std;
+
+// BOX COLORS
+const string BOX_COLOR = "\033[1;38;5;88m";
+const string RESET_COLOR = "\033[0m";
 
 // AUTOMATIC TEXT WRAPPING
 vector<string> wrapText(const string& text, int maxWidth)
@@ -71,7 +76,7 @@ void printBoxLine(const string& content, int width)
 {
     int textLength = visibleLength(content);
 
-    cout << "\033[31m||\033[0m"
+    cout << BOX_COLOR << "||" << RESET_COLOR
          << content;
 
     if (textLength < width)
@@ -79,9 +84,10 @@ void printBoxLine(const string& content, int width)
         cout << string(width - textLength, ' ');
     }
 
-    cout << "\033[31m||\033[0m" << endl;
+    cout << BOX_COLOR << "||" << RESET_COLOR << endl;
 }
 
+// DISPLAY QUESTION BOX
 void displayQuestionBox(const string& title, const vector<string>& options)
 {
     const int width = 86;
@@ -101,7 +107,7 @@ void displayQuestionBox(const string& title, const vector<string>& options)
 
     // TOP BORDER
     cout << padding
-         << "\033[31m+" << string(width + 2, '=') << "+\033[0m"
+         << BOX_COLOR << "+" << string(width + 2, '=') << "+" << RESET_COLOR
          << endl;
 
     // CENTERED TITLE
@@ -117,7 +123,7 @@ void displayQuestionBox(const string& title, const vector<string>& options)
 
     // TITLE BOTTOM BORDER
     cout << padding
-         << "\033[31m+" << string(width + 2, '=') << "+\033[0m"
+         << BOX_COLOR << "+" << string(width + 2, '=') << "+" << RESET_COLOR
          << endl;
 
     // OPTIONS WITH AUTOMATIC TEXT WRAPPING
@@ -145,7 +151,7 @@ void displayQuestionBox(const string& title, const vector<string>& options)
 
     // BOTTOM BORDER
     cout << padding
-         << "\033[31m+" << string(width + 2, '=') << "+\033[0m"
+         << BOX_COLOR << "+" << string(width + 2, '=') << "+" << RESET_COLOR
          << endl;
 
     // CENTERED INPUT PROMPT
@@ -157,5 +163,5 @@ void displayQuestionBox(const string& title, const vector<string>& options)
          << string(promptPadding, ' ')
          << prompt;
 
-    cout << "\033[0m";
+    cout << RESET_COLOR;
 }

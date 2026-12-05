@@ -27,15 +27,17 @@ using namespace std;
 void patientprofile(PatientData &patient, SymptomData &symptomData)
 {
     int choice;
-    
-    cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[31m||\033[0m                   PATIENT PROFILE MENU                     \033[31m||\033[0m" << endl;
-    cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[31m||\033[0m             [ 1 ] Update Personal Information              \033[31m||\033[0m" << endl;
-    cout << "                                                                           \033[31m||\033[0m             [ 2 ] View Symptom Summary                     \033[31m||\033[0m" << endl;
-    cout << "                                                                           \033[31m||\033[0m             [ 3 ] Print User Profile                       \033[31m||\033[0m" << endl;
-    cout << "                                                                           \033[31m||\033[0m             [ 4 ] Back to Main Menu                        \033[31m||\033[0m" << endl;
-    cout << "                                                                           \033[31m+==============================================================+\033[0m" << endl;
+    cout << endl;
+    cout << endl;
+    cout << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   PATIENT PROFILE MENU                     \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m             [ 1 ] Update Personal Information              \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m             [ 2 ] View Symptom Summary                     \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m             [ 3 ] Print User Profile                       \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m             [ 4 ] Back to Main Menu                        \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
     cout << "                                                                                               Enter your choice: ";
     cin >> choice;
 
@@ -52,7 +54,7 @@ void patientprofile(PatientData &patient, SymptomData &symptomData)
            displaySymptomSummary (symptomData);
             break;
         }
-        
+
         case 3: //print user profile
         {
             generatepatientpdf(patient, symptomData);
@@ -67,4 +69,3 @@ void patientprofile(PatientData &patient, SymptomData &symptomData)
     }
 
 }
-

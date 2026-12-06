@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include "healthcarefacility.h"
 #include <string>
@@ -50,27 +49,27 @@ void healthcarefacility()
         switch (doctorChoice)
         {
             case 1:
-                number = "09178362451";
-                location = "West Visayas State University Medical Center";
-                fee = "300-800 PHP";
-                day = "Monday, Wednesday, Friday";
-                time = "8:00 AM - 11:00 AM and 1:00 PM - 4:00 PM";
+                number = "09178362451                                  \033[1;38;2;225;132;132m||\033[0m";
+                location = "West Visayas State University Medical Center \033[1;38;2;225;132;132m||\033[0m";
+                fee = "300-800 PHP                                  \033[1;38;2;225;132;132m||\033[0m";
+                day = "Monday, Wednesday, Friday                    \033[1;38;2;225;132;132m||\033[0m";
+                time = "8:00 AM - 11:00 AM and 1:00 PM - 4:00 PM     \033[1;38;2;225;132;132m||\033[0m";
                 break;
 
             case 2:
-                number = "09285619374";
-                location = "Metro Iloilo Hospital and Medical Center, Inc.";
-                fee = "600-1000 PHP";
-                day = "Tuesday, Thursday, Saturday";
-                time = "9:00 AM - 12:00 PM and 2:00 PM - 5:00 PM";
+                 number = "09285619374                                  \033[1;38;2;225;132;132m||\033[0m";                                 
+                location = "Metro Iloilo Hospital and MedicalCenter, Inc.\033[1;38;2;225;132;132m||\033[0m";
+                fee = "600-1000 PHP                                 \033[1;38;2;225;132;132m||\033[0m";
+                day = "Tuesday, Thursday, Saturday                  \033[1;38;2;225;132;132m||\033[0m";
+                time = "9:00 AM - 12:00 PM and 2:00 PM - 5:00 PM     \033[1;38;2;225;132;132m||\033[0m";
                 break;
 
             case 3:
-                number = "09285619374";
-                location = "Western Visayas Medical Center";
-                fee = "500-1000 PHP";
-                day = "Wednesday, Friday, Sunday";
-                time = "8:00 AM - 11:00 AM and 2:00 PM - 4:00 PM";
+                number = "09285619374                                  \033[1;38;2;225;132;132m||\033[0m";
+                location = "Western Visayas Medical Center               \033[1;38;2;225;132;132m||\033[0m";
+                fee = "500-1000 PHP                                 \033[1;38;2;225;132;132m||\033[0m";
+                day = "Wednesday, Friday, Sunday                    \033[1;38;2;225;132;132m||\033[0m";
+                time = "8:00 AM - 11:00 AM and 2:00 PM - 4:00 PM     \033[1;38;2;225;132;132m||\033[0m";
                 break;
 
             default:
@@ -98,27 +97,27 @@ void healthcarefacility()
         switch (doctorChoice)
         {
             case 1:
-                number = "09162483957";
-                location = "Iloilo Mission Hospital";
-                fee = "1000 PHP";
-                day = "Monday, Tuesday, Saturday";
-                time = "9:00 AM - 12:00 PM and 3:00 PM - 5:00 PM";
+                number = "09162483957                                  \033[1;38;2;225;132;132m||\033[0m";
+                location = "Iloilo Mission Hospital                      \033[1;38;2;225;132;132m||\033[0m";
+                fee = "1000 PHP                                     \033[1;38;2;225;132;132m||\033[0m";
+                day = "Monday, Tuesday, Saturday                    \033[1;38;2;225;132;132m||\033[0m";
+                time = "9:00 AM - 12:00 AM and 3:00 PM - 5:00 PM     \033[1;38;2;225;132;132m||\033[0m";
                 break;
 
             case 2:
-                number = "09273461825";
-                location = "The Medical City Iloilo";
-                fee = "1000 - 2000 PHP";
-                day = "Wednesday, Friday, Saturday";
-                time = "8:00 AM - 11:00 AM and 1:00 PM - 4:00 PM";
+                number = "09273461825                                  \033[1;38;2;225;132;132m||\033[0m";
+                location = "The Medical City Iloilo                      \033[1;38;2;225;132;132m||\033[0m";
+                fee = "1000 - 2000 PHP                              \033[1;38;2;225;132;132m||\033[0m ";
+                day = "Wednesday, Friday, Saturday                  \033[1;38;2;225;132;132m||\033[0m";
+                time = "8:00 AM - 11:00 AM and 1:00 PM - 4:00 PM     \033[1;38;2;225;132;132m||\033[0m";
                 break;
 
             case 3:
-                number = "09986732145";
-                location = "St. Paul's Hospital Iloilo";
-                fee = "1000-2000 PHP";
-                day = "Tuesday, Thursday, Saturday";
-                time = "9:00 AM - 12:00 PM and 1:00 PM - 3:00 PM";
+                number = "09986732145                                  \033[1;38;2;225;132;132m||\033[0m";
+                location = "St. Paul's Hospital Iloilo                   \033[1;38;2;225;132;132m||\033[0m";
+                fee = "1000-2000 PHP                                \033[1;38;2;225;132;132m||\033[0m";
+                day = "Tuesday, Thursday, Saturday                  \033[1;38;2;225;132;132m||\033[0m";
+                time = "9:00 AM - 12:00 AM and 1:00 PM - 3:00 PM     \033[1;38;2;225;132;132m||\033[0m";
                 break;
 
             default:
@@ -240,7 +239,7 @@ void healthcarefacility()
     }
     else
     {
-        cout << "                                                                                               ADB connection failed or phone is offline." << endl;
+        cout << "                                                                                       ADB connection failed or phone is offline." << endl;
     }
 
     cout << endl;

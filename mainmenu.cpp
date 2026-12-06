@@ -32,7 +32,9 @@ void mainmenu(PatientData &patient, SymptomData &symptoms)
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 3 ] EXIT                               \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
         cout << "                                                                                               Enter your choice: ";
-        // Check if the input is a valid integer
+
+
+        // Check if the input is a valid integer (1, 2 or 3)
         if (!(cin >> choice))
         {
             cin.clear();
@@ -43,15 +45,16 @@ void mainmenu(PatientData &patient, SymptomData &symptoms)
         }
 
         cin.ignore(numeric_limits<streamsize>::max(), '\n');
-
+        
         switch (choice)
         {
+            // If user chooses one, go to healthcare assistance
             case 1:
             {
                 healthcare(patient, symptoms);
                 break;
             }
-
+            // If user chooses two, access patient profile
             case 2:
             {
                 cout << endl;
@@ -61,13 +64,13 @@ void mainmenu(PatientData &patient, SymptomData &symptoms)
 
                 break;
             }
-
+            // If user chooses three, exit the program
             case 3:
             {
                 exitprogram();
                 return;
             }
-
+            // If user enters an invalid choice, display error message
             default:
             {
                 cout << "Please choose a valid option." << endl;

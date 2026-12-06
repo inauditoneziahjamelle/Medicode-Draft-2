@@ -30,6 +30,7 @@ void patientconsent(PatientData &patient)
 
     cin >> choice;
 
+    // Check if the input is a valid integer (1 or 2)
     if (cin.fail())
     {
         cin.clear();
@@ -43,19 +44,21 @@ void patientconsent(PatientData &patient)
     cout << endl;
 
 
-
+    
     cout << endl;
     cout << endl;
     cout << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-
+    
+    // If the user agrees, proceed to collect personal information; if they disagree, exit the program
     if (choice == 1)
     {
         cout << "                                                                                     Please input here your personal information." << endl;
         patientpersonalinfo(patient);
         return;
     }
-
+    
+    // If user disagrees, exit the program
     else if (choice == 2)
     {
         cout << "                                                                                   Consent was not provided. MEDICODE will now close." << endl;

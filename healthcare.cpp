@@ -33,10 +33,12 @@ void healthcare(PatientData &patient,SymptomData &symptomData)
     cout << endl;
           cout << endl;
 
+          // If user chooses one, display the symptom summary
            if (nextChoice == 1)
         {
             displaySymptomSummary(symptomData); 
         }
+          // If user chooses two, connect to an available general practitioner
     else if (nextChoice == 2)
     {
         cout << endl;
@@ -44,11 +46,13 @@ void healthcare(PatientData &patient,SymptomData &symptomData)
         healthcarefacility();
         return;
     }
+          // If user chooses three, return to the main menu
     else if (nextChoice == 3)
     {
         mainmenu(patient,symptomData);
         return;
     }
+          // If user chooses four, exit the program
     else if (nextChoice == 4)
     {
         exitprogram();

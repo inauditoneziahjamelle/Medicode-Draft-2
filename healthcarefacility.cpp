@@ -1,8 +1,10 @@
+
 #include <iostream>
 #include "healthcarefacility.h"
 #include <string>
 #include "exitprogram.h"
 #include <cstdlib>
+#include <process.h>
 
 using namespace std;
 
@@ -34,9 +36,7 @@ void healthcarefacility()
 
     if (facilityChoice == 1)
     {
-        cout << endl;
-        cout << endl;
-          cout << endl;
+        cout << endl << endl << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   AVAILABLE PUBLIC DOCTORS                 \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
@@ -50,39 +50,31 @@ void healthcarefacility()
         switch (doctorChoice)
         {
             case 1:
-
-                number = "09178362451                                  \033[1;38;2;225;132;132m||\033[0m";
-                location = "West Visayas State University Medical Center \033[1;38;2;225;132;132m||\033[0m";
-                fee = "300-800 PHP                                  \033[1;38;2;225;132;132m||\033[0m";
-                day = "Monday, Wednesday, Friday                    \033[1;38;2;225;132;132m||\033[0m";
-                time = "8:00 AM - 11:00 AM and 1:00 PM - 4:00 PM     \033[1;38;2;225;132;132m||\033[0m";
-
+                number = "09178362451";
+                location = "West Visayas State University Medical Center";
+                fee = "300-800 PHP";
+                day = "Monday, Wednesday, Friday";
+                time = "8:00 AM - 11:00 AM and 1:00 PM - 4:00 PM";
                 break;
 
             case 2:
-
-                number = "09285619374                                  \033[1;38;2;225;132;132m||\033[0m";                                 
-                location = "Metro Iloilo Hospital and MedicalCenter, Inc.\033[1;38;2;225;132;132m||\033[0m";
-                fee = "600-1000 PHP                                 \033[1;38;2;225;132;132m||\033[0m";
-                day = "Tuesday, Thursday, Saturday                  \033[1;38;2;225;132;132m||\033[0m";
-                time = "9:00 AM - 12:00 PM and 2:00 PM - 5:00 PM     \033[1;38;2;225;132;132m||\033[0m";
-
+                number = "09285619374";
+                location = "Metro Iloilo Hospital and Medical Center, Inc.";
+                fee = "600-1000 PHP";
+                day = "Tuesday, Thursday, Saturday";
+                time = "9:00 AM - 12:00 PM and 2:00 PM - 5:00 PM";
                 break;
 
             case 3:
-
-                number = "09285619374                                  \033[1;38;2;225;132;132m||\033[0m";
-                location = "Western Visayas Medical Center               \033[1;38;2;225;132;132m||\033[0m";
-                fee = "500-1000 PHP                                 \033[1;38;2;225;132;132m||\033[0m";
-                day = "Wednesday, Friday, Sunday                    \033[1;38;2;225;132;132m||\033[0m";
-                time = "8:00 AM - 11:00 AM and 2:00 PM - 4:00 PM     \033[1;38;2;225;132;132m||\033[0m";
-
+                number = "09285619374";
+                location = "Western Visayas Medical Center";
+                fee = "500-1000 PHP";
+                day = "Wednesday, Friday, Sunday";
+                time = "8:00 AM - 11:00 AM and 2:00 PM - 4:00 PM";
                 break;
 
             default:
-
                 cout << "Invalid doctor selection!" << endl;
-
                 return;
         }
     }
@@ -92,13 +84,11 @@ void healthcarefacility()
 
     else if (facilityChoice == 2)
     {
-        cout << endl;
-        cout << endl;
-          cout << endl;
+        cout << endl << endl << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   AVAILABLE PRIVATE DOCTORS                \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-        cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 1 ] Dr. Daniel Santiagp                \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 1 ] Dr. Daniel Santiago                \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 2 ] Dr. Matthew Alcantara              \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 3 ] Dr. Gabriel Mendoza                \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
@@ -108,39 +98,31 @@ void healthcarefacility()
         switch (doctorChoice)
         {
             case 1:
-
-                number = "09162483957                                  \033[1;38;2;225;132;132m||\033[0m";
-                location = "Iloilo Mission Hospital                      \033[1;38;2;225;132;132m||\033[0m";
-                fee = "1000 PHP                                     \033[1;38;2;225;132;132m||\033[0m";
-                day = "Monday, Tuesday, Saturday                    \033[1;38;2;225;132;132m||\033[0m";
-                time = "9:00 AM - 12:00 AM and 3:00 PM - 5:00 PM     \033[1;38;2;225;132;132m||\033[0m";
-
+                number = "09162483957";
+                location = "Iloilo Mission Hospital";
+                fee = "1000 PHP";
+                day = "Monday, Tuesday, Saturday";
+                time = "9:00 AM - 12:00 PM and 3:00 PM - 5:00 PM";
                 break;
 
             case 2:
-
-                number = "09273461825                                  \033[1;38;2;225;132;132m||\033[0m";
-                location = "The Medical City Iloilo                      \033[1;38;2;225;132;132m||\033[0m";
-                fee = "1000 - 2000 PHP                              \033[1;38;2;225;132;132m||\033[0m ";
-                day = "Wednesday, Friday, Saturday                  \033[1;38;2;225;132;132m||\033[0m";
-                time = "8:00 AM - 11:00 AM and 1:00 PM - 4:00 PM     \033[1;38;2;225;132;132m||\033[0m";
-
+                number = "09273461825";
+                location = "The Medical City Iloilo";
+                fee = "1000 - 2000 PHP";
+                day = "Wednesday, Friday, Saturday";
+                time = "8:00 AM - 11:00 AM and 1:00 PM - 4:00 PM";
                 break;
 
             case 3:
-
-                number = "09986732145                                  \033[1;38;2;225;132;132m||\033[0m";
-                location = "St. Paul's Hospital Iloilo                   \033[1;38;2;225;132;132m||\033[0m";
-                fee = "1000-2000 PHP                                \033[1;38;2;225;132;132m||\033[0m";
-                day = "Tuesday, Thursday, Saturday                  \033[1;38;2;225;132;132m||\033[0m";
-                time = "9:00 AM - 12:00 AM and 1:00 PM - 3:00 PM     \033[1;38;2;225;132;132m||\033[0m";
-
+                number = "09986732145";
+                location = "St. Paul's Hospital Iloilo";
+                fee = "1000-2000 PHP";
+                day = "Tuesday, Thursday, Saturday";
+                time = "9:00 AM - 12:00 PM and 1:00 PM - 3:00 PM";
                 break;
 
             default:
-
                 cout << "                                                                                       Invalid doctor selection!" << endl;
-
                 return;
         }
     }
@@ -152,7 +134,6 @@ void healthcarefacility()
     {
         cout << endl;
         cout << "                                                                                               Returning to Main Menu..." << endl;
-
         return;
     }
 
@@ -164,17 +145,16 @@ void healthcarefacility()
         cout << endl;
         cout << "                                                                                               Exiting the program..." << endl;
         exitprogram();
-
+        return;
     }
 
 
     // INVALID FACILITY
 
     else
-    { 
+    {
         cout << endl;
         cout << "                                                                                               Invalid selection!" << endl;
-
         return;
     }
 
@@ -187,38 +167,80 @@ void healthcarefacility()
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m                               Selected Doctor!                           \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Doctor's Contact Number: |  " << number << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Doctor's Location:       |  " << location << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Consultation Fee:        |  " << fee << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Days of Availability:    |  " << day << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Time of Availability:    |  " << time << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mDoctor's Contact Number:\033[0m |  " << number << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mDoctor's Location:\033[0m       |  " << location << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mConsultation Fee:\033[0m        |  " << fee << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mDays of Availability:\033[0m    |  " << day << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mTime of Availability:\033[0m    |  " << time << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
     cout << endl;
+
 
 
     // WIRELESS PHONE DIALER
 
     cout << "                                                                                                 Opening phone dialer..." << endl;
 
-    string device = "adb-RF8WC00XQHP-cR6WsD._adb-tls-connect._tcp";
+    // ADB CONFIGURATION
+                                                                                                        const char* adbPath = "C:\\platform-tools\\adb.exe";
+                                                                                                        string phoneIP = "192.168.1.6:33411";
 
-    string command =
-        "\"C:\\platform-tools\\adb.exe\" "
-        "-s " + device +
-        " shell am start "
-        "-a android.intent.action.DIAL "
-        "-d tel:" + number;
+                                                                                                        // CONNECT TO SAMSUNG PHONE
+                                                                                                        int connectResult = _spawnl(
+                                                                                                            _P_WAIT,
+                                                                                                            adbPath,
+                                                                                                            "adb.exe",
+                                                                                                            "connect",
+                                                                                                            phoneIP.c_str(),
+                                                                                                            NULL
+    );
 
-    int result = system(command.c_str());
+    // CHECK CONNECTION STATUS
+                                                                                                    int stateResult = _spawnl(
+                                                                                                        _P_WAIT,
+                                                                                                        adbPath,
+                                                                                                        "adb.exe",
+                                                                                                        "-s",
+                                                                                                        phoneIP.c_str(),
+                                                                                                        "get-state",
+                                                                                                        NULL
+    );
 
-    if (result == 0)
+    // CHECK IF PHONE IS CONNECTED
+    if (connectResult == 0 && stateResult == 0)
     {
-        cout << "                                                                                      ADB command executed." << endl;
+        // PREPARE CLEAN TELEPHONE NUMBER
+        string telephone = "tel:" + number;
+
+        // OPEN SAMSUNG PHONE DIALER
+                                                                                                            int result = _spawnl(
+                                                                                                                _P_WAIT,
+                                                                                                                adbPath,
+                                                                                                                "adb.exe",
+                                                                                                                "-s",
+                                                                                                                phoneIP.c_str(),
+                                                                                                                "shell",
+                                                                                                                "am",
+                                                                                                                "start",
+                                                                                                                "-a",
+                                                                                                                "android.intent.action.DIAL",
+                                                                                                                "-d",
+                                                                                                                telephone.c_str(),
+                                                                                                                NULL
+        );
+
+        if (result == 0)
+        {
+            cout << "                                                                                      Phone dialer command executed." << endl;
+        }
+        else
+        {
+            cout << "                                                                                               Failed to open phone dialer." << endl;
+        }
     }
     else
     {
-        cout << "                                                                                               Failed to open phone dialer." << endl;
-        cout << "                                                                                           Check your wireless ADB connection." << endl;
+        cout << "                                                                                               ADB connection failed or phone is offline." << endl;
     }
 
     cout << endl;

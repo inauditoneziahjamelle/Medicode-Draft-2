@@ -203,11 +203,11 @@ void healthcarefacility()
     string device = "adb-RF8WC00XQHP-cR6WsD._adb-tls-connect._tcp";
 
     string command =
-        "\"C:\\platform-tools\\adb.exe\" "
-        "-s " + device +
-        " shell am start "
-        "-a android.intent.action.DIAL "
-        "-d tel:" + number;
+        "                                                                                                 \"C:\\platform-tools\\adb.exe\" "
+        "                                                                                                               -s " + device +
+        "                                                                                                          shell am start "
+        "                                                                                                  -a android.intent.action.DIAL "
+        "                                                                                                             -d tel:" + number;
 
     int result = system(command.c_str());
 

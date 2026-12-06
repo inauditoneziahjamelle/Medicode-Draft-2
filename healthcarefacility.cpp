@@ -187,11 +187,11 @@ void healthcarefacility()
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m                               Selected Doctor!                           \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Doctor's Contact Number: |  " << number << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Doctor's Location:       |  " << location << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Consultation Fee:        |  " << fee << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Days of Availability:    |  " << day << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m Time of Availability:    |  " << time << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mDoctor's Contact Number:\033[0m |  " << number << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mDoctor's Location:\033[0m       |  " << location << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mConsultation Fee:\033[0m        |  " << fee << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mDays of Availability:\033[0m    |  " << day << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mTime of Availability:\033[0m    |  " << time << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
     cout << endl;
 

@@ -784,16 +784,16 @@ void patientpersonalinfo(PatientData &patient)
 
     cout << "                                                                                                                                     " << endl;
     cout << "                                                                               I. GENERAL DATA                                           " << endl;
-    cout << "                                                                               Name: " << patient.name << "                              " << endl;
-    cout << "                                                                               Age: " << patient.age << "                                " << endl;
-    cout << "                                                                               Sex: " << patient.sexChoice << "                          " << endl;
-    cout << "                                                                               Address: " << patient.address << "                        " << endl;
-    cout << "                                                                               Civil Status: " << patient.civilStatus << "               " << endl;
+    cout << "                                                                               \033[33mName:\033[0m " << patient.name << "                              " << endl;
+    cout << "                                                                               \033[33mAge:\033[0m " << patient.age << "                                " << endl;
+    cout << "                                                                               \033[33mSex:\033[0m " << patient.sexChoice << "                          " << endl;
+    cout << "                                                                               \033[33mAddress:\033[0m " << patient.address << "                        " << endl;
+    cout << "                                                                               \033[33mCivil Status:\033[0m " << patient.civilStatus << "               " << endl;
 
 
     cout << endl;
     cout << "                                                                               II. HISTORY OF PRESENT ILLNESS" << endl;
-    string illnessPrefix = "                                                                               Illnesses: ";
+    string illnessPrefix = "                                                                               \033[33mIllnesses:\033[0m ";
 
     istringstream illnessStream(patient.historyPresentIllness);
     string illness;
@@ -817,28 +817,28 @@ void patientpersonalinfo(PatientData &patient)
 
     cout << endl;
     cout << "                                                                               III. PAST MEDICAL HISTORY" << endl;
-    cout << "                                                                               Operations: " << patient.operations << endl;
-    cout << "                                                                               Immunizations: " << patient.immunizations << endl;
-    cout << "                                                                               Allergies: " << patient.allergies << endl;
-    cout << "                                                                               Hospitalizations: " << patient.hospitalizations << endl;
-    cout << "                                                                               Maintenance Medications: " << patient.maintenanceMeds << endl;
-    cout << "                                                                               Others: " << patient.othersMedical << endl;
+    cout << "                                                                               \033[33mOperations:\033[0m " << patient.operations << endl;
+    cout << "                                                                               \033[33mImmunizations:\033[0m " << patient.immunizations << endl;
+    cout << "                                                                               \033[33mAllergies:\033[0m " << patient.allergies << endl;
+    cout << "                                                                               \033[33mHospitalizations:\033[0m " << patient.hospitalizations << endl;
+    cout << "                                                                               \033[33mMaintenance Medications:\033[0m " << patient.maintenanceMeds << endl;
+    cout << "                                                                               \033[33mOthers:\033[0m " << patient.othersMedical << endl;
 
 
     cout << endl;
     cout << "                                                                               IV. FAMILY HISTORY" << endl;
-    cout << "                                                                               Bronchial Asthma: " << patient.bronchialAsthma << endl;
-    cout << "                                                                               Diabetes Mellitus: " << patient.diabetesMellitus << endl;
-    cout << "                                                                               Hypertension: " << patient.hypertension << endl;
-    cout << "                                                                               Pulmonary Tuberculosis: " << patient.pulmonaryTuberculosis << endl;
-    cout << "                                                                               Others: " << patient.othersFamily << endl;
+    cout << "                                                                               \033[33mBronchial Asthma:\033[0m " << patient.bronchialAsthma << endl;
+    cout << "                                                                               \033[33mDiabetes Mellitus:\033[0m " << patient.diabetesMellitus << endl;
+    cout << "                                                                               \033[33mHypertension:\033[0m " << patient.hypertension << endl;
+    cout << "                                                                               \033[33mPulmonary Tuberculosis:\033[0m " << patient.pulmonaryTuberculosis << endl;
+    cout << "                                                                               \033[33mOthers:\033[0m " << patient.othersFamily << endl;
 
 
     cout << endl;
     cout << "                                                                               V. SOCIAL, ENVIRONMENTAL, PERSONAL HISTORY" << endl;
-    cout << "                                                                               Smoker: " << patient.smoker << endl;
-    cout << "                                                                               Alcoholic Beverage Drinker: " << patient.alcoholicBeverageDrinker << endl;
-    cout << "                                                                               Work/Environmental Hazards: " << patient.workEnvironmentalHazards << endl;
+    cout << "                                                                               \033[33mSmoker:\033[0m " << patient.smoker << endl;
+    cout << "                                                                               \033[33mAlcoholic Beverage Drinker:\033[0m " << patient.alcoholicBeverageDrinker << endl;
+    cout << "                                                                               \033[33mWork/Environmental Hazards:\033[0m " << patient.workEnvironmentalHazards << endl;
 
 
     // SHOW OB-GYNE SUMMARY ONLY FOR FEMALE
@@ -847,13 +847,13 @@ void patientpersonalinfo(PatientData &patient)
     {
         cout << endl;
         cout << "                                                                               VI. OB-GYNE HISTORY" << endl;
-        cout << "                                                                               Menarche: " << patient.menarche << endl;
-        cout << "                                                                               Menstrual History: " << patient.menstrualHistory << endl;
-        cout << "                                                                               Gravida: " << patient.gravida << endl;
-        cout << "                                                                               Para: " << patient.para << endl;
-        cout << "                                                                               Last Menstrual Period: " << patient.lastMenstrualPeriod << endl;
-        cout << "                                                                               Menopause: " << patient.menopause << endl;
-        cout << "                                                                               Others: " << patient.othersOBGyne << endl;
+        cout << "                                                                               \033[33mMenarche:\033[0m " << patient.menarche << endl;
+        cout << "                                                                               \033[33mMenstrual History:\033[0m " << patient.menstrualHistory << endl;
+        cout << "                                                                               \033[33mGravida:\033[0m " << patient.gravida << endl;
+        cout << "                                                                               \033[33mPara:\033[0m " << patient.para << endl;
+        cout << "                                                                               \033[33mLast Menstrual Period:\033[0m " << patient.lastMenstrualPeriod << endl;
+        cout << "                                                                               \033[33mMenopause:\033[0m " << patient.menopause << endl;
+        cout << "                                                                               \033[33mOthers:\033[0m " << patient.othersOBGyne << endl;
         cout << "\033[0m";
     }
 

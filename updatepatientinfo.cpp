@@ -39,36 +39,37 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
 // Updates Personal Information Based on User Choice
         switch (choice)
         {
+            // If user chooses one, update name
             case 1:
                 cout << "                                                                                               Current Name: " << patient.name << endl;
                 cout << "                                                                                               Enter New Name: ";
                 getline(cin, patient.name);
                 break;
-
+            // If user chooses two, update age
             case 2:
                 cout << "                                                                                               Current Age: " << patient.age << endl;
                 cout << "                                                                                               Enter New Age: ";
                 getline(cin, patient.age);
                 break;
-
+            // If user chooses three, update gender/sex
             case 3:
                 cout << "                                                                                               Current Sex: " << patient.sexChoice << endl;
                 cout << "                                                                                               Enter New Sex: ";
                 getline(cin, patient.sexChoice);
                 break;
-
+            // If user chooses four, update address
             case 4:
                 cout << "                                                                                               Current Address: " << patient.address << endl;
                 cout << "                                                                                               Enter New Address: ";
                 getline(cin, patient.address);
                 break;
-
+            // If user chooses five, update civil status
             case 5:
                 cout << "                                                                                               Current Civil Status: " << patient.civilStatus << endl;
                 cout << "                                                                                               Enter New Civil Status: ";
                 getline(cin, patient.civilStatus);
                 break;
-
+            // If user chooses six, update all personal information
             case 6:
                 cout << "                                                                                             Enter Updated Information\n";
 
@@ -87,17 +88,17 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
                 cout << "                                                                                               Civil Status: ";
                 getline(cin, patient.civilStatus);
                 break;
-
+            // If user chooses seven, go back to patient profile
             case 7:
                 cout << "\n                                                                                                  Returning...\n";
                 cout << "\n";
                 patientprofile(patient, symptomData);
                 return;
-
+            // If user enters an invalid choice, display error message
             default:
                 cout << "\n                                                                                                 Invalid choice.\n";
         }
-
+        // Display success message after updating information
         if (choice >= 1 && choice <= 6)
         {
             cout << endl;

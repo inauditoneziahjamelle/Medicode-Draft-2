@@ -61,23 +61,30 @@ int readChoice(int minimum, int maximum)
         int value;
 
 // Try Catch feature
+
+        // Try to convert the input to an integer and check for errors
         try
         {
             value = stoi(input, &position);
         }
+        
+        // Catch block to handle invalid input and out-of-range errors
         catch (const invalid_argument&)
         {
             cout << indent << "\033[1;38;2;225;132;132mPlease enter a number only.\033[0m" << endl;
             cout << indent << "Please enter your choice: ";
             continue;
         }
+        
+        // Catch block to handle out-of-range errors
         catch (const out_of_range&)
         {
             cout << indent << "\033[1;38;2;225;132;132mNumber is out of range.\033[0m" << endl;
             cout << indent << "Please enter your choice: ";
             continue;
         }
-
+        
+        // Check if the entire input was converted to an integer
         if (position != input.length())
         {
             cout << indent << "\033[1;38;2;225;132;132mPlease enter a number only.\033[0m" << endl;
@@ -85,6 +92,7 @@ int readChoice(int minimum, int maximum)
             continue;
         }
 
+        // Check if the value is within the specified range
         if (value < minimum || value > maximum)
         {
             cout << indent << "\033[1;38;2;225;132;132mInvalid choice.\033[0m" << endl;
@@ -162,6 +170,8 @@ void patientpersonalinfo(PatientData &patient)
     cout << endl;
 
     cout << "                                                                                                   Name of Patient: ";
+
+                                                                                                                // Read the patient's information using the readRequiredText function to ensure it's not empty
                                                                                                                 patient.name = readRequiredText();
 
     cout << "                                                                                                   Age: ";
@@ -198,6 +208,7 @@ void patientpersonalinfo(PatientData &patient)
     cout << endl;
     cout << "                                                                                                   Chief Complaint:" << endl;
 
+    // Read the patient's chief complaint using the readRequiredText function to ensure it's not empty
     patient.historyPresentIllness.clear();
     count = 0;
 
@@ -795,10 +806,12 @@ void patientpersonalinfo(PatientData &patient)
     cout << "                                                                               II. HISTORY OF PRESENT ILLNESS" << endl;
     string illnessPrefix = "                                                                               \033[33mIllnesses:\033[0m ";
 
+    // Use istringstream to read the patient's historyPresentIllness line by line
     istringstream illnessStream(patient.historyPresentIllness);
     string illness;
     bool firstIllness = true;
 
+    // Display each illness on a new line with proper indentation
     while (getline(illnessStream, illness))
     {
         if (!firstIllness)
@@ -814,7 +827,7 @@ void patientpersonalinfo(PatientData &patient)
         cout << illness << endl;
     }
 
-
+ // Display the rest of the patient information summary
     cout << endl;
     cout << "                                                                               III. PAST MEDICAL HISTORY" << endl;
     cout << "                                                                               \033[33mOperations:\033[0m " << patient.operations << endl;
@@ -880,7 +893,7 @@ void patientpersonalinfo(PatientData &patient)
     cout << "\033[1;38;2;225;132;132m                                                              +========================================================================================+\033[0m" << endl;
         cout << endl;
 
-
+        // Create a SymptomData object to hold the patient's symptom information
         SymptomData symptoms{};
         generalquestions(patient, symptoms);
         mainmenu(patient, symptoms);

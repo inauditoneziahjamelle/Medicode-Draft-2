@@ -155,7 +155,7 @@ void displayQuestionBox(const string& title, const vector<string>& options)
          << endl;
 
     // CENTERED INPUT PROMPT
-    string prompt = "Enter your choice: ";
+    string prompt = "                       \033[38;2;54;196;216mEnter your choice: \033[0m";
 
     int promptPadding = (width + 4 - prompt.length()) / 2;
 

@@ -157,7 +157,7 @@ void patientpersonalinfo(PatientData &patient)
 
     cout << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                  \033[1mPATIENT'S INFORMATION\033[0m                     \033[1;38;2;225;132;132m||\033[0m" << endl; 
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                  \033[1;38;2;255;104;104mPATIENT'S INFORMATION\033[0m                     \033[1;38;2;225;132;132m||\033[0m" << endl; 
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
 
     cout << endl;
@@ -166,7 +166,7 @@ void patientpersonalinfo(PatientData &patient)
 
 
     cout << endl;
-    cout << "                                                                                       I. GENERAL DATA" << endl;
+    cout << "                                                                                       \033[38;2;53;211;154mI. GENERAL DATA\033[0m" << endl;
     cout << endl;
 
     cout << "                                                                                                   Name of Patient: ";
@@ -186,7 +186,7 @@ void patientpersonalinfo(PatientData &patient)
     cout << "                                                                                                   Sex:" << endl;
     cout << "                                                                                                   [ 1 ] Male" << endl;
     cout << "                                                                                                   [ 2 ] Female" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
                                                                                                                 sexChoice = readChoice(1, 2);
     if (sexChoice == 1)
     {
@@ -204,9 +204,9 @@ void patientpersonalinfo(PatientData &patient)
     // II. HISTORY OF PRESENT ILLNESS
 
     cout << endl;
-    cout << "                                                                                       II. HISTORY OF PRESENT ILLNESS" << endl;
+    cout << "                                                                                       \033[38;2;53;211;154mII. HISTORY OF PRESENT ILLNESS\033[0m" << endl;
     cout << endl;
-    cout << "                                                                                                   Chief Complaint:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mChief Complaint:\033[0m" << endl;
 
     // Read the patient's chief complaint using the readRequiredText function to ensure it's not empty
     patient.historyPresentIllness.clear();
@@ -219,7 +219,7 @@ void patientpersonalinfo(PatientData &patient)
         cout << "                                                                                                   [ 3 ] Pain/Ache" << endl;
         cout << "                                                                                                   [ 4 ] Dizziness/Fatigue" << endl;
         cout << "                                                                                                   [ 5 ] Others" << endl;
-        cout << "                                                                                                   Enter choice: ";
+        cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
         option = readChoice(1, 5);
 
         item = "";
@@ -262,17 +262,17 @@ void patientpersonalinfo(PatientData &patient)
     // III. PAST MEDICAL HISTORY
 
     cout << endl;
-    cout << "                                                                                       III. PAST MEDICAL HISTORY" << endl;
+    cout << "                                                                                       \033[38;2;53;211;154mIII. PAST MEDICAL HISTORY\033[0m" << endl;
 
 
     // OPERATIONS
 
     cout << endl;
-    cout << "                                                                                                   OPERATIONS:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mOPERATIONS:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -297,11 +297,11 @@ void patientpersonalinfo(PatientData &patient)
     // IMMUNIZATIONS
 
     cout << endl;
-    cout << "                                                                                                   IMMUNIZATIONS:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mIMMUNIZATIONS:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Complete" << endl;
     cout << "                                                                                                   [ 2 ] Incomplete" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -327,11 +327,11 @@ void patientpersonalinfo(PatientData &patient)
     // ALLERGIES
 
     cout << endl;
-    cout << "                                                                                                   ALLERGIES:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mALLERGIES:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -356,11 +356,11 @@ void patientpersonalinfo(PatientData &patient)
     // HOSPITALIZATIONS
 
     cout << endl;
-    cout << "                                                                                                   HOSPITALIZATIONS:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mHOSPITALIZATIONS:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -385,11 +385,11 @@ void patientpersonalinfo(PatientData &patient)
     // MAINTENANCE MEDICATIONS
 
     cout << endl;
-    cout << "                                                                                                   MAINTENANCE MEDICATIONS:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mMAINTENANCE MEDICATIONS:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -414,10 +414,10 @@ void patientpersonalinfo(PatientData &patient)
     // OTHERS
 
     cout << endl;
-    cout << "                                                                                                   OTHERS" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mOTHERS\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 2);
 
     if (option == 1)
@@ -438,17 +438,17 @@ void patientpersonalinfo(PatientData &patient)
     // IV. FAMILY HISTORY
 
     cout << endl;
-    cout << "                                                                                       IV. FAMILY HISTORY" << endl;
+    cout << "                                                                                       \033[38;2;53;211;154mIV. FAMILY HISTORY\033[0m" << endl;
 
 
     // BRONCHIAL ASTHMA
 
     cout << endl;
-    cout << "                                                                                                   BRONCHIAL ASTHMA:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mBRONCHIAL ASTHMA:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -464,11 +464,11 @@ void patientpersonalinfo(PatientData &patient)
     // DIABETES MELLITUS
 
     cout << endl;
-    cout << "                                                                                                   DIABETES MELLITUS:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mDIABETES MELLITUS:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -484,11 +484,11 @@ void patientpersonalinfo(PatientData &patient)
     // HYPERTENSION
 
     cout << endl;
-    cout << "                                                                                                   HYPERTENSION:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mHYPERTENSION:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -504,11 +504,11 @@ void patientpersonalinfo(PatientData &patient)
     // PULMONARY TUBERCULOSIS
 
     cout << endl;
-    cout << "                                                                                                   PULMONARY TUBERCULOSIS:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mPULMONARY TUBERCULOSIS:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -524,10 +524,10 @@ void patientpersonalinfo(PatientData &patient)
     // FAMILY HISTORY OTHERS
 
     cout << endl;
-    cout << "                                                                                                   OTHERS" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mOTHERS\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 2);
 
     if (option == 1)
@@ -548,17 +548,17 @@ void patientpersonalinfo(PatientData &patient)
     // V. SOCIAL, ENVIRONMENTAL, PERSONAL HISTORY
 
     cout << endl;
-    cout << "                                                                                       V. SOCIAL, ENVIRONMENTAL, PERSONAL HISTORY" << endl;
+    cout << "                                                                                       \033[38;2;53;211;154mV. SOCIAL, ENVIRONMENTAL, PERSONAL HISTORY\033[0m" << endl;
 
 
     // SMOKER
 
     cout << endl;
-    cout << "                                                                                                   SMOKER:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mSMOKER:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Former Smoker" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -574,11 +574,11 @@ void patientpersonalinfo(PatientData &patient)
     // ALCOHOLIC BEVERAGE DRINKER
 
     cout << endl;
-    cout << "                                                                                                   ALCOHOLIC BEVERAGE DRINKER:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mALCOHOLIC BEVERAGE DRINKER:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Occasionally" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -594,11 +594,11 @@ void patientpersonalinfo(PatientData &patient)
     // WORK / ENVIRONMENTAL HAZARDS
 
     cout << endl;
-    cout << "                                                                                                   WORK/ENVIRONMENTAL HAZARDS:" << endl;
+    cout << "                                                                                                   \033[38;2;54;196;176mWORK/ENVIRONMENTAL HAZARDS:\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Yes" << endl;
     cout << "                                                                                                   [ 2 ] No" << endl;
     cout << "                                                                                                   [ 3 ] Unknown" << endl;
-    cout << "                                                                                                   Enter choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
     option = readChoice(1, 3);
 
     if (option == 1)
@@ -625,17 +625,17 @@ void patientpersonalinfo(PatientData &patient)
     if (patient.sexChoice == "Female")
     {
         cout << endl;
-        cout << "                                                                                       VI. OB-GYNE HISTORY" << endl;
+        cout << "                                                                                       \033[38;2;53;211;154mVI. OB-GYNE HISTORY\033[0m" << endl;
         cout << endl;
 
         // MENARCHE
-        cout << "                                                                                                   MENARCHE (First menstruation):" << endl;
+        cout << "                                                                                                   \033[38;2;54;196;176mMENARCHE (First menstruation):\033[0m" << endl;
         cout << "                                                                                                   [ 1 ] Before 10 years old" << endl;
         cout << "                                                                                                   [ 2 ] 10-12 years old" << endl;
         cout << "                                                                                                   [ 3 ] 13-15 years old" << endl;
         cout << "                                                                                                   [ 4 ] 16 years old or above" << endl;
         cout << "                                                                                                   [ 5 ] Unknown" << endl;
-        cout << "                                                                                                   Enter choice: ";
+        cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
         option = readChoice(1, 5);
 
         if (option == 1)
@@ -653,12 +653,12 @@ void patientpersonalinfo(PatientData &patient)
         // MENSTRUAL HISTORY
 
         cout << endl;
-        cout << "                                                                                                   MENSTRUAL HISTORY:" << endl;
+        cout << "                                                                                                   \033[38;2;54;196;176mMENSTRUAL HISTORY:\033[0m" << endl;
         cout << "                                                                                                   [ 1 ] Regular" << endl;
         cout << "                                                                                                   [ 2 ] Irregular" << endl;
         cout << "                                                                                                   [ 3 ] Not Applicable" << endl;
         cout << "                                                                                                   [ 4 ] Unknown" << endl;
-        cout << "                                                                                                   Enter choice: ";
+        cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
         option = readChoice(1, 4);
 
         if (option == 1)
@@ -674,13 +674,13 @@ void patientpersonalinfo(PatientData &patient)
         // GRAVIDA
 
         cout << endl;
-        cout << "                                                                                                   GRAVIDA (Number of pregnancies):" << endl;
+        cout << "                                                                                                   \033[38;2;54;196;176mGRAVIDA (Number of pregnancies):\033[0m" << endl;
         cout << "                                                                                                   [ 1 ] 0" << endl;
         cout << "                                                                                                   [ 2 ] 1" << endl;
         cout << "                                                                                                   [ 3 ] 2" << endl;
         cout << "                                                                                                   [ 4 ] 3 or more" << endl;
         cout << "                                                                                                   [ 5 ] Unknown" << endl;
-        cout << "                                                                                                   Enter choice: ";
+        cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
         option = readChoice(1, 5);
 
         if (option == 1)
@@ -698,13 +698,13 @@ void patientpersonalinfo(PatientData &patient)
         // PARA
 
         cout << endl;
-        cout << "                                                                                                   PARA (Number of living children):" << endl;
+        cout << "                                                                                                   \033[38;2;54;196;176mPARA (Number of living children):\033[0m" << endl;
         cout << "                                                                                                   [ 1 ] No living children" << endl;
         cout << "                                                                                                   [ 2 ] One living child" << endl;
         cout << "                                                                                                   [ 3 ] Two living children" << endl;
         cout << "                                                                                                   [ 4 ] Three or more living children" << endl;
         cout << "                                                                                                   [ 5 ] Unknown" << endl;
-        cout << "                                                                                                   Enter choice: ";
+        cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
         option = readChoice(1, 5);
 
         if (option == 1)
@@ -722,12 +722,12 @@ void patientpersonalinfo(PatientData &patient)
         // LAST MENSTRUAL PERIOD
 
         cout << endl;
-        cout << "                                                                                                   LAST MENSTRUAL PERIOD:" << endl;
+        cout << "                                                                                                   \033[38;2;54;196;176mLAST MENSTRUAL PERIOD:\033[0m" << endl;
         cout << "                                                                                                   [ 1 ] Within the last month" << endl;
         cout << "                                                                                                   [ 2 ] 1-3 months ago" << endl;
         cout << "                                                                                                   [ 3 ] More than 3 months ago" << endl;
         cout << "                                                                                                   [ 4 ] Unknown" << endl;
-        cout << "                                                                                                   Enter choice: ";
+        cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
         option = readChoice(1, 4);
 
         if (option == 1)
@@ -743,11 +743,11 @@ void patientpersonalinfo(PatientData &patient)
         // MENOPAUSE
 
         cout << endl;
-        cout << "                                                                                                   MENOPAUSE (Permanent cessation of menstruation):" << endl;
+        cout << "                                                                                                   \033[38;2;54;196;176mMENOPAUSE (Permanent cessation of menstruation):\033[0m" << endl;
         cout << "                                                                                                   [ 1 ] Yes" << endl;
         cout << "                                                                                                   [ 2 ] No" << endl;
         cout << "                                                                                                   [ 3 ] Unknown" << endl;
-        cout << "                                                                                                   Enter choice: ";
+        cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
         option = readChoice(1, 3);
 
         if (option == 1)
@@ -761,10 +761,10 @@ void patientpersonalinfo(PatientData &patient)
         // OB-GYNE OTHERS
 
         cout << endl;
-        cout << "                                                                                                   OTHERS:" << endl;
+        cout << "                                                                                                   \033[38;2;54;196;176mOTHERS:\033[0m" << endl;
         cout << "                                                                                                   [ 1 ] Yes" << endl;
         cout << "                                                                                                   [ 2 ] No" << endl;
-        cout << "                                                                                                   Enter choice: ";
+        cout << "                                                                                                   \033[38;2;54;196;216mEnter choice: \033[0m";
         option = readChoice(1, 2);
 
         if (option == 1)
@@ -787,14 +787,14 @@ void patientpersonalinfo(PatientData &patient)
     cout << endl;
     cout << endl;
     cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
-    cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m                PATIENT INFORMATION SUMMARY                 \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m                \033[1;38;2;255;104;104mPATIENT INFORMATION SUMMARY\033[0m                 \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
 
     cout << "                                                                                               Patient ID: " << patient.patientID << "             " << endl;
 
 
     cout << "                                                                                                                                     " << endl;
-    cout << "                                                                               I. GENERAL DATA                                           " << endl;
+    cout << "                                                                               \033[38;2;53;211;154mI. GENERAL DATA\033[0m                                           " << endl;
     cout << "                                                                               \033[33mName:\033[0m " << patient.name << "                              " << endl;
     cout << "                                                                               \033[33mAge:\033[0m " << patient.age << "                                " << endl;
     cout << "                                                                               \033[33mSex:\033[0m " << patient.sexChoice << "                          " << endl;
@@ -803,7 +803,7 @@ void patientpersonalinfo(PatientData &patient)
 
 
     cout << endl;
-    cout << "                                                                               II. HISTORY OF PRESENT ILLNESS" << endl;
+    cout << "                                                                               \033[38;2;53;211;154mII. HISTORY OF PRESENT ILLNESS\033[0m" << endl;
     string illnessPrefix = "                                                                               \033[33mIllnesses:\033[0m ";
 
     // Use istringstream to read the patient's historyPresentIllness line by line
@@ -829,7 +829,7 @@ void patientpersonalinfo(PatientData &patient)
 
  // Display the rest of the patient information summary
     cout << endl;
-    cout << "                                                                               III. PAST MEDICAL HISTORY" << endl;
+    cout << "                                                                               \033[38;2;53;211;154mIII. PAST MEDICAL HISTORY\033[0m" << endl;
     cout << "                                                                               \033[33mOperations:\033[0m " << patient.operations << endl;
     cout << "                                                                               \033[33mImmunizations:\033[0m " << patient.immunizations << endl;
     cout << "                                                                               \033[33mAllergies:\033[0m " << patient.allergies << endl;
@@ -839,7 +839,7 @@ void patientpersonalinfo(PatientData &patient)
 
 
     cout << endl;
-    cout << "                                                                               IV. FAMILY HISTORY" << endl;
+    cout << "                                                                               \033[38;2;53;211;154mIV. FAMILY HISTORY\033[0m" << endl;
     cout << "                                                                               \033[33mBronchial Asthma:\033[0m " << patient.bronchialAsthma << endl;
     cout << "                                                                               \033[33mDiabetes Mellitus:\033[0m " << patient.diabetesMellitus << endl;
     cout << "                                                                               \033[33mHypertension:\033[0m " << patient.hypertension << endl;
@@ -848,7 +848,7 @@ void patientpersonalinfo(PatientData &patient)
 
 
     cout << endl;
-    cout << "                                                                               V. SOCIAL, ENVIRONMENTAL, PERSONAL HISTORY" << endl;
+    cout << "                                                                               \033[38;2;53;211;154mV. SOCIAL, ENVIRONMENTAL, PERSONAL HISTORY\033[0m" << endl;
     cout << "                                                                               \033[33mSmoker:\033[0m " << patient.smoker << endl;
     cout << "                                                                               \033[33mAlcoholic Beverage Drinker:\033[0m " << patient.alcoholicBeverageDrinker << endl;
     cout << "                                                                               \033[33mWork/Environmental Hazards:\033[0m " << patient.workEnvironmentalHazards << endl;
@@ -859,7 +859,7 @@ void patientpersonalinfo(PatientData &patient)
     if (patient.sexChoice == "Female")
     {
         cout << endl;
-        cout << "                                                                               VI. OB-GYNE HISTORY" << endl;
+        cout << "                                                                               \033[38;2;53;211;154mVI. OB-GYNE HISTORY\033[0m" << endl;
         cout << "                                                                               \033[33mMenarche:\033[0m " << patient.menarche << endl;
         cout << "                                                                               \033[33mMenstrual History:\033[0m " << patient.menstrualHistory << endl;
         cout << "                                                                               \033[33mGravida:\033[0m " << patient.gravida << endl;
@@ -875,7 +875,7 @@ void patientpersonalinfo(PatientData &patient)
     cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
     cout << "                                                                                                   [ 1 ] Proceed" << endl;
     cout << "                                                                                                   [ 2 ] Exit" << endl;
-    cout << "                                                                                               Enter your choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter your choice: \033[0m";
     choice = readChoice(1, 2);
 
     if (choice == 1)
@@ -889,7 +889,7 @@ void patientpersonalinfo(PatientData &patient)
         cout << endl;
         cout << endl;
     cout << "\033[1;38;2;225;132;132m                                                              +========================================================================================+\033[0m" << endl;
-    cout << "\033[1;38;2;225;132;132m                                                              ||\033[0m                               \033[1mGENERAL PATIENT QUESTIONS\033[0m                             \033[1;38;2;225;132;132m ||\033[0m" << endl; 
+    cout << "\033[1;38;2;225;132;132m                                                              ||\033[0m                               \033[1;38;2;255;104;104mGENERAL PATIENT QUESTIONS\033[0m                             \033[1;38;2;225;132;132m ||\033[0m" << endl; 
     cout << "\033[1;38;2;225;132;132m                                                              +========================================================================================+\033[0m" << endl;
         cout << endl;
 

@@ -34,7 +34,7 @@ bool genquesnum1(PatientData &patient, SymptomData &symptomData)
     int choice;
 
     displayQuestionBox("QUESTION 1: DURATION", {
-        "How long have you experienced this problem?",
+        "\033[38;2;160;160;160mHow long have you experienced this problem?\033[0m",
         "",
         "[ 1 ] Today - Started today",
         "[ 2 ] A Few Days - Lasted 1-3 days",
@@ -84,7 +84,7 @@ bool genquesnum2(PatientData &patient, SymptomData &symptomData)
     int choice;
 
     displayQuestionBox("QUESTION 2: SEVERITY", {
-        "How severe is your concern?",
+        "\033[38;2;160;160;160mHow severe is your concern?\033[0m",
         "",
         "[ 1 ] Mild - Does not greatly affect daily activities",
         "[ 2 ] Moderate - Makes some daily activities difficult",
@@ -138,7 +138,7 @@ bool genquesnum3(PatientData &patient, SymptomData &symptomData)
     int choice;
 
     displayQuestionBox("QUESTION 3: IMPACT ON ACTIVITIES", {
-        "How does this concern affect your activities?",
+        "\033[38;2;160;160;160mHow does this concern affect your activities?\033[0m",
         "",
         "[ 1 ] Not at All - Daily activities are mostly unaffected",
         "[ 2 ] Slightly - Some activities are affected",
@@ -198,7 +198,7 @@ bool genquesnum4(PatientData &patient, SymptomData &symptomData)
     int choice;
 
     displayQuestionBox("QUESTION 4: CONDITION PROGRESSION", {
-        "Is your condition getting worse?",
+        "\033[38;2;160;160;160mIs your condition getting worse?\033[0m",
         "",
         "[ 1 ] Yes - Becoming more severe",
         "[ 2 ] No - Staying the same",
@@ -258,7 +258,7 @@ bool genquesnum5(PatientData &patient, SymptomData &symptomData)
     int choice;
 
     displayQuestionBox("QUESTION 5: OTHER SYMPTOMS", {
-        "Do you have other symptoms or concerns?",
+        "\033[38;2;160;160;160mDo you have other symptoms or concerns?\033[0m",
         "",
         "[ 1 ] Yes - Describe in a sentence",
         "[ 2 ] No",
@@ -314,7 +314,7 @@ bool genquesnum6(PatientData &patient, SymptomData &symptomData)
     while (true)
     {
         displayQuestionBox("QUESTION 6: URGENT WARNING SIGNS", {
-            "Are you experiencing any urgent warning signs?",
+            "\033[38;2;160;160;160mAre you experiencing any urgent warning signs?\033[0m",
             "",
             "[ 1 ] Difficulty breathing",
             "[ 2 ] Chest pain or pressure",
@@ -368,8 +368,8 @@ bool genquesnum6(PatientData &patient, SymptomData &symptomData)
                 cout << "                                                                                           You already added \"" << sign << "\".\n";
             }
             cout << endl;
-            cout << "                                                                                       Selected so far: " << selectedSigns << "\n";
-            cout << "                                                                                       Add another? (1. Yes, 2. No): ";
+            cout << "                                                                                       \033[38;2;54;196;216mSelected so far:\033[0m " << selectedSigns << "\n";
+            cout << "                                                                                       \033[38;2;54;196;216mAdd another?\033[0m (1. Yes, 2. No): ";
 
             int addMore = readChoice(1, 2);
 
@@ -419,7 +419,7 @@ bool genquesnum7(PatientData &patient, SymptomData &symptomData)
     int choice;
 
     displayQuestionBox("QUESTION 7: MEDICATION AND TREATMENT", {
-        "Have you taken any medication or received treatment?",
+        "\033[38;2;160;160;160mHave you taken any medication or received treatment?\033[0m",
         "",
         "[ 1 ] Yes",
         "[ 2 ] No",
@@ -473,7 +473,7 @@ bool genquesnum8(PatientData &patient, SymptomData &symptomData)
     int choice;
 
     displayQuestionBox("QUESTION 8: ADDITIONAL NOTES", {
-        "Is there anything else you'd like to add?",
+        "\033[38;2;160;160;160mIs there anything else you'd like to add?\033[0m",
         "",
         "[ 1 ] Yes",
         "[ 2 ] No",
@@ -485,7 +485,7 @@ bool genquesnum8(PatientData &patient, SymptomData &symptomData)
 
     if (choice == 1)
     {
-        cout << "                                                                               Please enter anything else you'd like to add: ";
+        cout << "                                                                               \033[38;2;54;196;216mPlease enter anything else you'd like to add: \033[0m";
 
         getline(cin >> ws, symptomData.additionalNotes);
 
@@ -528,7 +528,7 @@ bool genquesnum8(PatientData &patient, SymptomData &symptomData)
 void displaySymptomSummary(const SymptomData &symptomData)
 {
 
-    displayQuestionBox("SYMPTOM SUMMARY", {
+    displayQuestionBox("\033[1;38;2;255;104;104mSYMPTOM SUMMARY\033[0m", {
         "\033[33mDuration:\033[0m " + symptomData.duration,
         "\033[33mSeverity:\033[0m " + symptomData.severity,
         "\033[33mImpact on Activities:\033[0m " + symptomData.impact,
@@ -546,7 +546,7 @@ void displaySymptomSummary(const SymptomData &symptomData)
     {
         cout << endl;
         cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
-        cout << "\033[31m                                                                           ||  \033[0m                      \033[1mIMPORTANT!:\033[0m                         \033[31m||\033[0m" << endl;
+        cout << "\033[31m                                                                           ||  \033[0m                      \033[1;31mIMPORTANT!:\033[0m                         \033[31m||\033[0m" << endl;
         cout << "\033[31m                                                                           +==============================================================+\033[0m" << endl;
         cout << "\033[31m                                                                           ||         \033[0m     \033[3mYou selected an urgent warning sign.\033[0m          \033[31m||\033[0m" << endl;
         cout << "\033[31m                                                                           ||      \033[0m    \033[3mDo not wait for an automated consultation.\033[0m        \033[31m||\033[0m" << endl;

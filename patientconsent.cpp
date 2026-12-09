@@ -15,18 +15,18 @@ void patientconsent(PatientData &patient)
 
     cout << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||  \033[0m                    \033[1;38;5;88mPATIENT CONSENT\033[0m                       \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||  \033[0m                    \033[1;91mPATIENT CONSENT\033[0m                       \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                                                            \033[1;38;2;225;132;132m||\033[0m" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     \033[3mBy using MEDICODE, your personal and medical\033[0m           \033[1;38;2;225;132;132m||" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     \033[3minformation will be collected to help provide\033[0m          \033[1;38;2;225;132;132m||" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     \033[3mhealthcare navigation and connect you with a GP.\033[0m       \033[1;38;2;225;132;132m||" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     \033[3;38;2;54;196;216mBy using MEDICODE, your personal and medical\033[0m           \033[1;38;2;225;132;132m||" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     \033[3;38;2;54;196;216minformation will be collected to help provide\033[0m          \033[1;38;2;225;132;132m||" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     \033[3;38;2;54;196;216mhealthcare navigation and connect you with a GP.\033[0m       \033[1;38;2;225;132;132m||" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                                                            \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||============================================================||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                        [ 1 ] Agree                         \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                        [ 2 ] Disagree                      \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                                                   Enter your choice: ";
+    cout << "                                                                                                   \033[38;2;54;196;216mEnter your choice:\033[0m ";
 
     cin >> choice;
 
@@ -53,7 +53,7 @@ void patientconsent(PatientData &patient)
     // If the user agrees, proceed to collect personal information; if they disagree, exit the program
     if (choice == 1)
     {
-        cout << "                                                                                     Please input here your personal information." << endl;
+        cout << "                                                                                     \033[38;2;160;160;160mPlease input here your personal information.\033[0m" << endl;
         patientpersonalinfo(patient);
         return;
     }

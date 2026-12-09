@@ -19,7 +19,7 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
         cout << endl;
         cout << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
-        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m               \033[1;38;5;88mUPDATE PERSONAL INFORMATION\033[0m                  \033[1;38;2;225;132;132m||\033[0m" << endl; 
+        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m               \033[1;38;2;255;104;104mUPDATE PERSONAL INFORMATION\033[0m                  \033[1;38;2;225;132;132m||\033[0m" << endl; 
         cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 1 ] Update Name                             \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 2 ] Update Age                              \033[1;38;2;225;132;132m||\033[0m" << endl;
@@ -30,7 +30,7 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
         cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 7 ] Back                                    \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
 
-        cout << "                                                                                               Enter your choice: ";
+        cout << "                                                                                               \033[38;2;54;196;216mEnter your choice: \033[0m";
         cin >> choice;
         cout << endl;
 
@@ -42,31 +42,31 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
             // If user chooses one, update name
             case 1:
                 cout << "                                                                                               Current Name: " << patient.name << endl;
-                cout << "                                                                                               Enter New Name: ";
+                cout << "                                                                                               \033[38;2;54;196;216mEnter New Name: \033[0m";
                 getline(cin, patient.name);
                 break;
             // If user chooses two, update age
             case 2:
                 cout << "                                                                                               Current Age: " << patient.age << endl;
-                cout << "                                                                                               Enter New Age: ";
+                cout << "                                                                                               \033[38;2;54;196;216mEnter New Age: \033[0m";
                 getline(cin, patient.age);
                 break;
             // If user chooses three, update gender/sex
             case 3:
                 cout << "                                                                                               Current Sex: " << patient.sexChoice << endl;
-                cout << "                                                                                               Enter New Sex: ";
+                cout << "                                                                                               \033[38;2;54;196;216mEnter New Sex: \033[0m";
                 getline(cin, patient.sexChoice);
                 break;
             // If user chooses four, update address
             case 4:
                 cout << "                                                                                               Current Address: " << patient.address << endl;
-                cout << "                                                                                               Enter New Address: ";
+                cout << "                                                                                               \033[38;2;54;196;216mEnter New Address: \033[0m";
                 getline(cin, patient.address);
                 break;
             // If user chooses five, update civil status
             case 5:
                 cout << "                                                                                               Current Civil Status: " << patient.civilStatus << endl;
-                cout << "                                                                                               Enter New Civil Status: ";
+                cout << "                                                                                               \033[38;2;54;196;216mEnter New Civil Status: \033[0m";
                 getline(cin, patient.civilStatus);
                 break;
             // If user chooses six, update all personal information
@@ -90,7 +90,7 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
                 break;
             // If user chooses seven, go back to patient profile
             case 7:
-                cout << "\n                                                                                                  Returning...\n";
+                cout << "\n                                                                                                  \033[32mReturning...\033[0m\n";
                 cout << "\n";
                 patientprofile(patient, symptomData);
                 return;

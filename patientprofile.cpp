@@ -33,7 +33,7 @@ void patientprofile(PatientData &patient, SymptomData &symptomData)
     cout << endl;
     cout << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   PATIENT PROFILE MENU                     \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   \033[1;38;2;255;104;104mPATIENT PROFILE MENU\033[0m                     \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m             [ 1 ] Update Personal Information              \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m             [ 2 ] View Symptom Summary                     \033[1;38;2;225;132;132m||\033[0m" << endl;
@@ -41,7 +41,7 @@ void patientprofile(PatientData &patient, SymptomData &symptomData)
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m             [ 4 ] Delete Patient Profile                   \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m             [ 5 ] Back to Main Menu                        \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                                               Enter your choice: ";
+    cout << "                                                                                               \033[38;2;54;196;216mEnter your choice: \033[0m";
     cin >> choice;
 
     switch (choice)

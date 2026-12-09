@@ -20,14 +20,14 @@ void healthcarefacility()
 
     cout << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                CHOOSE A HEALTHCARE FACILITY                \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                \033[1;38;2;255;104;104mCHOOSE A HEALTHCARE FACILITY\033[0m                \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 1 ] Public Hospital                    \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 2 ] Private Hospital                   \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 3 ] Back to Main Menu                  \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 4 ] Exit                               \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                                               Enter your choice: ";
+    cout << "                                                                                               \033[38;2;54;196;216mEnter your choice: \033[0m";
     cin >> facilityChoice;
 
 
@@ -37,13 +37,13 @@ void healthcarefacility()
     {
         cout << endl << endl << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-        cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   AVAILABLE PUBLIC DOCTORS                 \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   \033[1;38;2;255;104;104mAVAILABLE PUBLIC DOCTORS\033[0m                 \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 1 ] Dr. Adrian Villanueva              \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 2 ] Dr. Marcus Javier                  \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 3 ] Dr. Nathaniel Cruz                 \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-        cout << "                                                                                               Enter your choice: ";
+        cout << "                                                                                               \033[38;2;54;196;216mEnter your choice: \033[0m";
         cin >> doctorChoice;
 
         switch (doctorChoice)
@@ -85,13 +85,13 @@ void healthcarefacility()
     {
         cout << endl << endl << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-        cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   AVAILABLE PRIVATE DOCTORS                \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   \033[1;38;2;255;104;104mAVAILABLE PRIVATE DOCTORS\033[0m                \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 1 ] Dr. Daniel Santiago                \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 2 ] Dr. Matthew Alcantara              \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                   [ 3 ] Dr. Gabriel Mendoza                \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-        cout << "                                                                                               Enter your choice: ";
+        cout << "                                                                                               \033[38;2;54;196;216mEnter your choice: \033[0m";
         cin >> doctorChoice;
 
         switch (doctorChoice)
@@ -164,7 +164,7 @@ void healthcarefacility()
     cout << endl;
     cout << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
-    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m                               Selected Doctor!                           \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m                               \033[1;38;2;255;104;104mSelected Doctor!\033[0m                           \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mDoctor's Contact Number:\033[0m |  " << number << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m \033[33mDoctor's Location:\033[0m       |  " << location << endl;
@@ -178,7 +178,7 @@ void healthcarefacility()
 
     // WIRELESS PHONE DIALER
 
-    cout << "                                                                                                 Opening phone dialer..." << endl;
+    cout << "                                                                                                 \033[32mOpening phone dialer...\033[0m" << endl;
 
     // ADB CONFIGURATION
                                                                                                         const char* adbPath = "C:\\platform-tools\\adb.exe";
@@ -230,7 +230,7 @@ void healthcarefacility()
 
         if (result == 0)
         {
-            cout << "                                                                                      Phone dialer command executed." << endl;
+            cout << "                                                                                      \033[32mPhone dialer command executed.\033[0m" << endl;
         }
         else
         {

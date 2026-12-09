@@ -409,11 +409,11 @@ void generatepatientpdf(const PatientData &patient,
     if (result >= 0)
     {
         cout << endl;
-        cout << "                                                                               PDF generated successfully: MEDICODE_Summary.pdf" << endl;
+        cout << "                                                                               \033[32mPDF generated successfully: MEDICODE_Summary.pdf\033[0m" << endl;
     }
     else
     {
         cout << endl;
-        cout << "                                                                                           PDF generation failed." << endl;
+        cout << "                                                                                           \033[31mPDF generation failed.\033[0m" << endl;
     }
 }

@@ -20,18 +20,18 @@ void deletePatientInformation(PatientData &patient, SymptomData &symptomData)
         cout << endl;
         cout << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
-        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m               DELETE PERSONAL INFORMATION                  \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m               \033[1;38;2;255;104;104mDELETE PERSONAL INFORMATION\033[0m                  \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
-        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 1 ] Delete Name                              \033[1;38;2;225;132;132m||\033[0m" << endl;
-        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 2 ] Delete Age                               \033[1;38;2;225;132;132m||\033[0m" << endl;
-        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 3 ] Delete Sex                               \033[1;38;2;225;132;132m||\033[0m" << endl;
-        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 4 ] Delete Address                           \033[1;38;2;225;132;132m||\033[0m" << endl;
-        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 5 ] Delete Civil Status                      \033[1;38;2;225;132;132m||\033[0m" << endl;
-        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 6 ] Delete All Information                   \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 1 ] Delete Name                             \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 2 ] Delete Age                              \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 3 ] Delete Sex                              \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 4 ] Delete Address                          \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 5 ] Delete Civil Status                     \033[1;38;2;225;132;132m||\033[0m" << endl;
+        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 6 ] Delete All Information                  \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 7 ] Back                                    \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
 
-        cout << "                                                                                               Enter your choice: ";
+        cout << "                                                                                               \033[38;2;54;196;216mEnter your choice: \033[0m";
         cin >> choice;
         cout << endl;
 
@@ -84,14 +84,14 @@ void deletePatientInformation(PatientData &patient, SymptomData &symptomData)
 
             // Invalid Choice
             default:
-                cout << "\n                                                                                                 Invalid choice.\n";
+                cout << "\n                                                                                                 \033[31mInvalid choice.\033[0m\n";
         }
 
         // Display Success Message
         if (choice >= 1 && choice <= 6)
         {
             cout << endl;
-            cout << "                                                                                       Personal information deleted successfully!" << endl;
+            cout << "                                                                                       \033[32mPersonal information deleted successfully!\033[0m" << endl;
             cout << endl;
         }
 

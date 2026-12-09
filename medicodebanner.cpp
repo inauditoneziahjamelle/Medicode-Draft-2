@@ -56,22 +56,22 @@ cout << R"(
         cout << endl;
         cout << "\033[1;38;2;225;132;132m";
         cout << "                                                                           +==============================================================+" << endl;
-        cout << "                                                                           ||  \033[0m                       \033[1;38;5;88mDISCLAIMER:\033[0m         \033[1;38;2;225;132;132m               ||" << endl;
+        cout << "                                                                           ||  \033[0m                       \033[1;91mDISCLAIMER:\033[0m         \033[1;38;2;225;132;132m               ||" << endl;
         cout << "                                                                           +==============================================================+" << endl;
         cout << "                                                                           ||                                                            ||" << endl;
-        cout << "                                                                           || \033[0m  \033[3mMEDICODE asks questions about your symptoms and\033[0m    \033[1;38;2;225;132;132m      ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mconnects you to available General Practitioners (GPs)\033[0m   \033[1;38;2;225;132;132m ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mwho can provide general health guidance.\033[0m               \033[1;38;2;225;132;132m  ||" << endl;
+        cout << "                                                                           || \033[0m  \033[3;38;2;54;196;216mMEDICODE asks questions about your symptoms and\033[0m    \033[1;38;2;225;132;132m      ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3;38;2;54;196;216mconnects you to available General Practitioners (GPs)\033[0m   \033[1;38;2;225;132;132m ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3;38;2;54;196;216mwho can provide general health guidance.\033[0m               \033[1;38;2;225;132;132m  ||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         ||                                                            ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mIt caters only to Green Triage cases, which are\033[0m        \033[1;38;2;225;132;132m  ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mgenerally non-emergency conditions that are bearable\033[0m    \033[1;38;2;225;132;132m ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mand can wait for routine medical assessment.\033[0m             \033[1;38;2;225;132;132m||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3;38;2;54;196;216mIt caters only to Green Triage cases, which are\033[0m        \033[1;38;2;225;132;132m  ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3;38;2;54;196;216mgenerally non-emergency conditions that are bearable\033[0m    \033[1;38;2;225;132;132m ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3;38;2;54;196;216mand can wait for routine medical assessment.\033[0m             \033[1;38;2;225;132;132m||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         ||                                                            ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mA GP may refer you to a Specialized Practitioner\033[0m       \033[1;38;2;225;132;132m  ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mif necessary. \033[0m                                       \033[1;38;2;225;132;132m    ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3;38;2;54;196;216mA GP may refer you to a Specialized Practitioner\033[0m       \033[1;38;2;225;132;132m  ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3;38;2;54;196;216mif necessary. \033[0m                                       \033[1;38;2;225;132;132m    ||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         ||                                                            ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         ||  \033[0m \033[3mMEDICODE does not directly diagnose illnesses or \033[0m     \033[1;38;2;225;132;132m   ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         ||  \033[0m \033[3mprovide Specialized Practitioner consultations. \033[0m      \033[1;38;2;225;132;132m   ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         ||  \033[0m \033[3;38;2;54;196;216mMEDICODE does not directly diagnose illnesses or \033[0m     \033[1;38;2;225;132;132m   ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         ||  \033[0m \033[3;38;2;54;196;216mprovide Specialized Practitioner consultations. \033[0m      \033[1;38;2;225;132;132m   ||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         ||                                                            ||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         +==============================================================+" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         ||   \033[0m                     [ 1 ] Proceed                     \033[1;38;2;225;132;132m  ||" << endl;
@@ -80,7 +80,7 @@ cout << R"(
         
         while (true)
         {
-            cout << "                                                                                                   Enter your choice: ";
+            cout << "                                                                                                   \033[38;2;54;196;216mEnter your choice:\033[0m ";
             cin >> choice;
             cout << endl;
 

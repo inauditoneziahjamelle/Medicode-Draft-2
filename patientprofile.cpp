@@ -11,6 +11,7 @@
 #include "updatepatientinfo.h"
 #include "patientprofile.h"
 #include "symptomdata.h"
+#include "deletepatientinfo.h"
 #include <string>
 #include <cstdio>
 #include <sstream>
@@ -65,30 +66,7 @@ void patientprofile(PatientData &patient, SymptomData &symptomData)
 
         case 4: //delete patient profile
         {
-            char confirmation;
-
-            cout << endl;
-            cout << "                                                                           Are you sure you want to delete your patient profile? (Y/N): ";
-            cin >> confirmation;
-
-            if (confirmation == 'Y' || confirmation == 'y')
-            {
-                patient = PatientData{};
-                symptomData = SymptomData{};
-
-                cout << endl;
-                cout << "                                                                           \033[1;38;2;225;132;132mPatient profile successfully deleted.\033[0m" << endl;
-                cout << "                                                                           Returning to Main Menu..." << endl;
-
-                mainmenu(patient, symptomData);
-            }
-            else
-            {
-                cout << endl;
-                cout << "                                                                           Patient profile deletion cancelled." << endl;
-                patientprofile(patient, symptomData);
-            }
-
+            deletePatientInformation(patient, symptomData);
             break;
         }
 

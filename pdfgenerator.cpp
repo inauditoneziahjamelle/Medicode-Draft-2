@@ -38,6 +38,7 @@ namespace
         string word;
         string currentLine;
 
+
         while (input >> word)
         {
             if (word.length() > maxChars)

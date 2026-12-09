@@ -121,7 +121,7 @@ void healthcarefacility()
                 break;
 
             default:
-                cout << "                                                                                       Invalid doctor selection!" << endl;
+                cout << "                                                                                       \033[31mInvalid doctor selection!\033[0m" << endl;
                 return;
         }
     }
@@ -142,7 +142,7 @@ void healthcarefacility()
     else if (facilityChoice == 4)
     {
         cout << endl;
-        cout << "                                                                                               Exiting the program..." << endl;
+        cout << "                                                                                               \033[31mExiting the program...\033[0m" << endl;
         exitprogram();
         return;
     }
@@ -153,7 +153,7 @@ void healthcarefacility()
     else
     {
         cout << endl;
-        cout << "                                                                                               Invalid selection!" << endl;
+        cout << "                                                                                               \033[31mInvalid selection!\033[0m" << endl;
         return;
     }
 
@@ -162,7 +162,7 @@ void healthcarefacility()
 
     cout << endl;
     cout << endl;
-          cout << endl;
+    cout << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m||\033[0m                               Selected Doctor!                           \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                    \033[1;38;2;225;132;132m+============================================================================+\033[0m" << endl;
@@ -234,12 +234,12 @@ void healthcarefacility()
         }
         else
         {
-            cout << "                                                                                               Failed to open phone dialer." << endl;
+            cout << "                                                                                               \033[31mFailed to open phone dialer.\033[0m" << endl;
         }
     }
     else
     {
-        cout << "                                                                                       ADB connection failed or phone is offline." << endl;
+        cout << "                                                                                       \033[31mADB connection failed or phone is offline.\033[0m" << endl;
     }
 
     cout << endl;

@@ -46,7 +46,7 @@ vector<string> wrapText(const string& text, int maxWidth)
     return lines;
 }
 
-// CALCULATE VISIBLE TEXT LENGTH (IGNORES ANSI COLOR CODES)
+// TEXT LENGTH
 int visibleLength(const string& text)
 {
     int length = 0;

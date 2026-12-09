@@ -21,7 +21,7 @@ void healthcare(PatientData &patient,SymptomData &symptomData)
     cout << endl;
           cout << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                     HEALTHCARE ASSISTANCE                  \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                     \033[1;38;5;88mHEALTHCARE ASSISTANCE\033[0m                  \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     [ 1 ] View Symptom Summary                             \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     [ 2 ] Connect to an Available General Practitioner     \033[1;38;2;225;132;132m||\033[0m" << endl;
@@ -42,7 +42,7 @@ void healthcare(PatientData &patient,SymptomData &symptomData)
     else if (nextChoice == 2)
     {
         cout << endl;
-        cout << "                                                                                   Connecting to an Available General Practitioner...\n";
+        cout << "                                                                                    \033[32mConnecting to an Available General Practitioner...\033[0m" << endl;
         healthcarefacility();
         return;
     }

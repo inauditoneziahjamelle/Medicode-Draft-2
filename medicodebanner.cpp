@@ -46,36 +46,36 @@ cout << R"(
 // Display Disclaimer                   
         cout << "\033[0m";
         cout << "\033[1;38;5;88m";
-        cout << "                                                                                           ▄ ▄ ▄                               " << endl;
-        cout << "                                                                                           ▄███▄ ████▄  ▄██▄  ▄██▀▀▀  ▄ ▄      " << endl;
-        cout << "                                                                                           ▄▀█▀▄  ▄██▀ ██  ██ ██▄▄▄  ▀█▀█▀     " << endl;
-        cout << "                                                                                                 ███▄▄  ▀██▀  ▀█▄▄█▀ ▀█▀█▀     " << endl;
+        cout << "                                                                                              ▄ ▄ ▄                               " << endl;
+        cout << "                                                                                              ▄███▄ ████▄  ▄██▄  ▄██▀▀▀  ▄ ▄      " << endl;
+        cout << "                                                                                              ▄▀█▀▄  ▄██▀ ██  ██ ██▄▄▄  ▀█▀█▀     " << endl;
+        cout << "                                                                                                    ███▄▄  ▀██▀  ▀█▄▄█▀ ▀█▀█▀     " << endl;
         cout << "\033[0m";
         
         cout << endl;
         cout << endl;
         cout << "\033[1;38;2;225;132;132m";
         cout << "                                                                           +==============================================================+" << endl;
-        cout << "                                                                           ||  \033[0m                       \033[1mDISCLAIMER:\033[0m        \033[1;38;2;225;132;132m                ||" << endl;
+        cout << "                                                                           ||  \033[0m                       \033[1;38;5;88mDISCLAIMER:\033[0m         \033[1;38;2;225;132;132m               ||" << endl;
         cout << "                                                                           +==============================================================+" << endl;
         cout << "                                                                           ||                                                            ||" << endl;
         cout << "                                                                           || \033[0m  \033[3mMEDICODE asks questions about your symptoms and\033[0m    \033[1;38;2;225;132;132m      ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mconnects you to available General Practitioners (GPs)\033[0m  \033[1;38;2;225;132;132m  ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mwho can provide general health guidance.\033[0m              \033[1;38;2;225;132;132m   ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mconnects you to available General Practitioners (GPs)\033[0m   \033[1;38;2;225;132;132m ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mwho can provide general health guidance.\033[0m               \033[1;38;2;225;132;132m  ||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         ||                                                            ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mIt caters only to Green Triage cases, which are\033[0m       \033[1;38;2;225;132;132m   ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mgenerally non-emergency conditions that are bearable\033[0m   \033[1;38;2;225;132;132m  ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mand can wait for routine medical assessment.\033[0m            \033[1;38;2;225;132;132m ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mIt caters only to Green Triage cases, which are\033[0m        \033[1;38;2;225;132;132m  ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mgenerally non-emergency conditions that are bearable\033[0m    \033[1;38;2;225;132;132m ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mand can wait for routine medical assessment.\033[0m             \033[1;38;2;225;132;132m||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         ||                                                            ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mA GP may refer you to a Specialized Practitioner\033[0m      \033[1;38;2;225;132;132m   ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mif necessary. \033[0m                                      \033[1;38;2;225;132;132m     ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mA GP may refer you to a Specialized Practitioner\033[0m       \033[1;38;2;225;132;132m  ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         || \033[0m  \033[3mif necessary. \033[0m                                       \033[1;38;2;225;132;132m    ||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         ||                                                            ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         ||  \033[0m \033[3mMEDICODE does not directly diagnose illnesses or \033[0m    \033[1;38;2;225;132;132m    ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         ||  \033[0m \033[3mprovide Specialized Practitioner consultations. \033[0m     \033[1;38;2;225;132;132m    ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         ||  \033[0m \033[3mMEDICODE does not directly diagnose illnesses or \033[0m     \033[1;38;2;225;132;132m   ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         ||  \033[0m \033[3mprovide Specialized Practitioner consultations. \033[0m      \033[1;38;2;225;132;132m   ||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         ||                                                            ||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         +==============================================================+" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         ||   \033[0m                     [ 1 ] Proceed                    \033[1;38;2;225;132;132m   ||" << endl;
-        cout << "  \033[1;38;2;225;132;132m                                                                         ||   \033[0m                     [ 2 ] No                      \033[1;38;2;225;132;132m      ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         ||   \033[0m                     [ 1 ] Proceed                     \033[1;38;2;225;132;132m  ||" << endl;
+        cout << "  \033[1;38;2;225;132;132m                                                                         ||   \033[0m                     [ 2 ] No                       \033[1;38;2;225;132;132m     ||" << endl;
         cout << "  \033[1;38;2;225;132;132m                                                                         +==============================================================+\033[0m" << endl;
         
         while (true)
@@ -86,7 +86,7 @@ cout << R"(
 
             if (choice == 1)
             {
-                cout << "                                                                                           Proceeding to Patient Consent Form..." << endl;
+                cout << "                                                                                           \033[32mProceeding to Patient Consent Form...\033[0m" << endl;
 
                 patientconsent(patient);
 
@@ -100,13 +100,13 @@ cout << R"(
             else
             {
                 cout << endl;
-                cout << "                                                                                              Please choose either 1 or 2." << endl;
+                cout << "                                                                                               \033[31mPlease choose either 1 or 2.\033[0m" << endl;
             }
         }
     }
     else
     {
-        cout << "                                                                                             USSD Invalid. Please Try Again." << endl;
+        cout << "                                                                                             \033[31mUSSD Invalid. Please Try Again.\033[0m" << endl;
         return false;
     }
 }

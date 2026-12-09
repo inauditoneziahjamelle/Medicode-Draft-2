@@ -19,7 +19,7 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
         cout << endl;
         cout << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
-        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m               UPDATE PERSONAL INFORMATION                  \033[1;38;2;225;132;132m||\033[0m" << endl; 
+        cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m               \033[1;38;5;88mUPDATE PERSONAL INFORMATION\033[0m                  \033[1;38;2;225;132;132m||\033[0m" << endl; 
         cout << "\033[1;38;2;225;132;132m                                                                           +==============================================================+\033[0m" << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 1 ] Update Name                             \033[1;38;2;225;132;132m||\033[0m" << endl;
         cout << "\033[1;38;2;225;132;132m                                                                           ||\033[0m              [ 2 ] Update Age                              \033[1;38;2;225;132;132m||\033[0m" << endl;
@@ -96,13 +96,13 @@ void updatePatientInformation(PatientData &patient, SymptomData &symptomData)
                 return;
             // If user enters an invalid choice, display error message
             default:
-                cout << "\n                                                                                                 Invalid choice.\n";
+                cout << "\n                                                                                                 \033[31mInvalid choice.\033[0m\n";
         }
         // Display success message after updating information
         if (choice >= 1 && choice <= 6)
         {
             cout << endl;
-            cout << "                                                                                       Personal information updated successfully!" << endl;
+            cout << "                                                                                       \033[32mPersonal information updated successfully!\033[0m" << endl;
             cout << endl;
         }
 

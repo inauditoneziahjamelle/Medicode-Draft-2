@@ -1,7 +1,5 @@
-
 #include <iostream>
 #include <string>
-
 #include "patientdata.h"
 #include "medicodebanner.h"
 #include "mainmenu.h"
@@ -29,7 +27,7 @@ int main()
     if (!medicodebanner(patient, symptomData))
     {
         cout << endl;
-        cout << "                                                                                       Invalid USSD code. MEDICODE will now close." << endl;
+        cout << "                                                                                       \033[31mInvalid USSD code. MEDICODE will now close.\033[0m" << endl;
         return false;
     }
 

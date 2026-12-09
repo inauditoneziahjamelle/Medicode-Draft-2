@@ -15,14 +15,14 @@ void patientconsent(PatientData &patient)
 
     cout << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||  \033[0m                    \033[1mPATIENT CONSENT\033[0m                       \033[1;38;2;225;132;132m||\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||  \033[0m                    \033[1;38;5;88mPATIENT CONSENT\033[0m                       \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                                                            \033[1;38;2;225;132;132m||" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                                                            \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     \033[3mBy using MEDICODE, your personal and medical\033[0m           \033[1;38;2;225;132;132m||" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     \033[3minformation will be collected to help provide\033[0m          \033[1;38;2;225;132;132m||" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m     \033[3mhealthcare navigation and connect you with a GP.\033[0m       \033[1;38;2;225;132;132m||" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                                                            \033[1;38;2;225;132;132m||\033[0m" << endl;
-    cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
+    cout << "                                                                           \033[1;38;2;225;132;132m||============================================================||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                        [ 1 ] Agree                         \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m||\033[0m                        [ 2 ] Disagree                      \033[1;38;2;225;132;132m||\033[0m" << endl;
     cout << "                                                                           \033[1;38;2;225;132;132m+==============================================================+\033[0m" << endl;
@@ -61,14 +61,14 @@ void patientconsent(PatientData &patient)
     // If user disagrees, exit the program
     else if (choice == 2)
     {
-        cout << "                                                                                   Consent was not provided. MEDICODE will now close." << endl;
+        cout << "                                                                                   \033[31mConsent was not provided. MEDICODE will now close.\033[0m" << endl;
         exitprogram();
 
         return;
     }
     else
     {
-        cout << "                                                                                     Invalid choice. Please choose either 1 or 2." << endl;
+        cout << "                                                                                     \033[31mInvalid choice. Please choose either 1 or 2.\033[0m" << endl;
         patientconsent(patient);
     }
 }
